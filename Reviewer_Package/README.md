@@ -1,13 +1,8 @@
-**BangladeshiVQA: Reviewer Package**  
-   
-    
+**BangladeshiVQA: Reviewer Package**   
    
   Everything needed to check the numbers in the paper, without access to the authors' machines.  
    
-    
-   
   **Contents**  
-  
 |  |  |  
 | - | - |  
 |   |    |  
@@ -20,12 +15,6 @@
 | `MANIFEST.csv` |  Size and md5 of every prediction and judge file, so a reviewer can verify nothing was altered. |  
   
    
-   
-   
-    
-   
-    
-   
   **Evaluation protocol**  
 - **Test split**: 718 items (Level 1 = 324, Level 2 = 328, Level 3 = 66; Existence 206, Counting 118, Attribute 328, Reasoning 48, OCR 18).  
 - **Refined Accuracy (RA)**: answers are normalized (Unicode NFC, Bangla/Arabic digits to words, dari and punctuation removed, one trailing classifier stripped) and credited when the normalized tokens are equal or one is a contiguous run of the other. A missing answer counts as wrong (n never shrinks).  
@@ -34,9 +23,6 @@
 - **Format cleanup**: image tokens and leading `উত্তর:` prefixes are stripped in memory before scoring. The raw files in `predictions/` are unchanged.  
    
   **What changed from the reviewed version**  
-   
-    
-   
   The reviewed paper reported 706 evaluated items from a 7,038-pair release. The public release now has 7,197 pairs and a 718-item test split; every number in `results/` is computed on that split. Two Gemini 2.5 models were retired by the provider and were replaced by their successors (Gemini 3.8 Flash and Gemini 3.5 Flash Lite), and Gemini 3.5 Flash by Gemini 3.6 Flash.  
    
   **Notebooks**  
