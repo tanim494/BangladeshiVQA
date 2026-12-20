@@ -1,0 +1,5042 @@
+[
+    {
+        "image_id": "CS_1261",
+        "q_type": "Attribute",
+        "question": "আকাশের একপাশে কোন কোন রঙের আভা দেখা যাচ্ছে?",
+        "answer": "সোনালি ও কমলা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1261",
+        "q_type": "Existence",
+        "question": "রাস্তায় কোন রিকশা আছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1261",
+        "q_type": "Reasoning",
+        "question": "ছবিটি দিনের কোন সময়ে তোলা?",
+        "answer": "বিকাল",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1261",
+        "q_type": "Counting",
+        "question": "কয়টি ল্যাম্পপোস্টে আলো জ্বলছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0606",
+        "q_type": "Counting",
+        "question": "নৌকায় মোট কয়জন মানুষ যাচ্ছে?",
+        "answer": "৫ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0606",
+        "q_type": "Attribute",
+        "question": "নৌকার সামনে থাকা পুঁটলিটি কোন রঙের?",
+        "answer": "আকাশি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0606",
+        "q_type": "Existence",
+        "question": "নৌকার পেছনে কি সবুজ পাহাড় দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0606",
+        "q_type": "Reasoning",
+        "question": "নৌকার পেছনে কে বৈঠা বাইছেন?",
+        "answer": "এক শিশু",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0837",
+        "q_type": "Attribute",
+        "question": "রিকশার যাত্রীটি কোন রঙের চাদর দিয়ে নিজেকে ঢেকে রেখেছেন?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0837",
+        "q_type": "Existence",
+        "question": "রাস্তার পাশে থাকা খুঁটিতে কি পোস্টার দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0837",
+        "q_type": "Counting",
+        "question": "দৃশ্যটিতে কয়টি খুঁটি দেখা যাচ্ছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0837",
+        "q_type": "Reasoning",
+        "question": "রিকশার যাত্রী পলিথিন দিয়ে নিজেকে ঢেকে রেখেছেন কেন?",
+        "answer": "বৃষ্টির জন্য",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1545",
+        "q_type": "Attribute",
+        "question": "মালার লকেট কোন রঙের?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1545",
+        "q_type": "Counting",
+        "question": "ছবিতে কয়টি ছোট বেগুনি ফুল দেখা যাচ্ছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1545",
+        "q_type": "Existence",
+        "question": "কোলাজে কি কোনো মাটির টেপা পুতুল আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1039",
+        "q_type": "Attribute",
+        "question": "প্লেট কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1039",
+        "q_type": "Existence",
+        "question": "প্লেটে কি লেবুর টুকরো আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1039",
+        "q_type": "Attribute",
+        "question": "ভর্তাগুলো কিসের তৈরি কাপে রাখা হয়েছে?",
+        "answer": "প্লাস্টিকের কাপে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_2021",
+        "q_type": "Attribute",
+        "question": "ব্যক্তির প্যান্ট কোন রঙের?",
+        "answer": "কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_2021",
+        "q_type": "Counting",
+        "question": "উঠানে কয়জন ব্যক্তি দাঁড়িয়ে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2021",
+        "q_type": "Existence",
+        "question": "পেছনে কি টিনের চালের ঘর দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2021",
+        "q_type": "Attribute",
+        "question": "গ্রামীণ বাড়ির উঠানটি কেমন?",
+        "answer": "কর্দমাক্ত",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1485",
+        "q_type": "Attribute",
+        "question": "ঐতিহ্যবাহী কাঁথা বা চাদরটি কোন রঙের?",
+        "answer": "নীল এবং সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1485",
+        "q_type": "Reasoning",
+        "question": "নকশি কাঁথাটি মাটিতে বিছানো?",
+        "answer": "না",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1485",
+        "q_type": "Attribute",
+        "question": "চাদরটিতে কেমন নকশা দেখা যাচ্ছে?",
+        "answer": "জ্যামিতিক নকশা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1485",
+        "q_type": "Attribute",
+        "question": "চাদরটিতে কোন রঙের সুতোর সেলাইয়ের কাজ আছে?",
+        "answer": "সাদা সুতোর",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0746",
+        "q_type": "Counting",
+        "question": "স্কুল ভবনের সামনে কয়টি খিলানযুক্ত প্রবেশদ্বার আছে?",
+        "answer": "৫ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0746",
+        "q_type": "Existence",
+        "question": "স্কুল ভবনের সামনে কি সিঁড়ি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0746",
+        "q_type": "Attribute",
+        "question": "বৈদ্যুতিক খুঁটির গায়ে থাকা লেখাগুলো কোন রঙের?",
+        "answer": "লাল রঙের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0746",
+        "q_type": "Attribute",
+        "question": "ছবিতে দৃশ্যমান স্কুল ভবনটি কেমন?",
+        "answer": "প্রাচীন ও ঐতিহ্যবাহী",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1103",
+        "q_type": "Counting",
+        "question": "সামনে কয়জন নারী বসে আছেন?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1103",
+        "q_type": "Attribute",
+        "question": "নারীরা কী পরে আছেন?",
+        "answer": "শাড়ি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1103",
+        "q_type": "Existence",
+        "question": "বাঁশের তৈরি ঘর দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1484",
+        "q_type": "Attribute",
+        "question": "মেঝেতে বিছিয়ে রাখা শাড়িটি কোন রঙের?",
+        "answer": "উজ্জ্বল নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1484",
+        "q_type": "Existence",
+        "question": "শাড়িটি কি নকশাদার টাইলস বিছানো মেঝের ওপর রাখা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1484",
+        "q_type": "Attribute",
+        "question": "এটি কী ধরনের কাঁথা?",
+        "answer": "নকশি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0522",
+        "q_type": "Attribute",
+        "question": "মহিলাটির পরা সালোয়ার কোন রঙের?",
+        "answer": "গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0522",
+        "q_type": "Counting",
+        "question": "সৈকতে কয়টি সাইকেল দেখা যাচ্ছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0522",
+        "q_type": "Existence",
+        "question": "পেছনে কি কোনো পালহীন নৌকা দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1768",
+        "q_type": "Attribute",
+        "question": "দাঁড়িয়ে থাকা বিক্রেতার মাথায় কী আছে?",
+        "answer": "মাথাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1768",
+        "q_type": "Attribute",
+        "question": "বিক্রেতা কোন রঙের স্ট্রাইপ শার্ট পরেছেন?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1768",
+        "q_type": "Existence",
+        "question": "দোকানের পেছনে কি বাংলায় লেখা কোনো সাইনবোর্ড আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1768",
+        "q_type": "Counting",
+        "question": "পণ্যের পাশে কয়জন বিক্রেতা দাঁড়িয়ে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1048",
+        "q_type": "Attribute",
+        "question": "প্লেটের মাঝখানে কী পরিবেশন করা হয়েছে?",
+        "answer": "সাদা ভাত",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1048",
+        "q_type": "Attribute",
+        "question": "ভাত ও ভাজি সাজানো প্লেটটি কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1048",
+        "q_type": "Existence",
+        "question": "কাঁচের বাটিতে কি দই পরিবেশন করা হয়েছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1682",
+        "q_type": "Attribute",
+        "question": "ডানপাশের এক্সকাভেটরটি কোন রঙের?",
+        "answer": "হলুদ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1682",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি বহুতল ভবন দৃশ্যমান?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1682",
+        "q_type": "Attribute",
+        "question": "বামে কী দেখা যাচ্ছে?",
+        "answer": "ইটের দেয়াল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1903",
+        "q_type": "Attribute",
+        "question": "কেটে রাখা আমড়াটির ভেতরের অংশটির রং কেমন?",
+        "answer": "হালকা হলুদ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1903",
+        "q_type": "Attribute",
+        "question": "পেছনের পাত্রটি কোন রঙের?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1903",
+        "q_type": "Existence",
+        "question": "হাতের তালুতে কি কেটে রাখা আমড়া দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1625",
+        "q_type": "Attribute",
+        "question": "শহরের রাস্তাটি কেমন অবস্থায় আছে?",
+        "answer": "প্লাবিত",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1625",
+        "q_type": "Existence",
+        "question": "সামনের দিকে মোটরসাইকেল আরোহীর পাশে কী দেখা যাচ্ছে?",
+        "answer": "১ টি অটোরিকশা",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1625",
+        "q_type": "Reasoning",
+        "question": "রাস্তায় পানি জমে যানবাহন চলাচল ব্যাহত হওয়ার এই অবস্থাকে কী বলে?",
+        "answer": "জলাবদ্ধতা",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1869",
+        "q_type": "Attribute",
+        "question": "থালাটি কীসের তৈরি?",
+        "answer": "সিরামিকের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1869",
+        "q_type": "Attribute",
+        "question": "নয়নতারা ফুলটি কোন রঙের?",
+        "answer": "গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1869",
+        "q_type": "Counting",
+        "question": "থালাটিতে কয়টি নয়নতারা ফুল আছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0679",
+        "q_type": "Attribute",
+        "question": "খাবারের থালাটি কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0679",
+        "q_type": "Existence",
+        "question": "ভাতের ওপরে কি কাঁচা মরিচ আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0679",
+        "q_type": "Counting",
+        "question": "ছবিতে কয়টি খাবারের থালি দেখা যাচ্ছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1737",
+        "q_type": "Existence",
+        "question": "ছবিতে কি দেব-দেবীর মুখোশ আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1737",
+        "q_type": "Attribute",
+        "question": "হস্তশিল্পগুলো কোন রঙের?",
+        "answer": "লালচে-বাদামী",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1737",
+        "q_type": "Reasoning",
+        "question": "এই ঐতিহ্যবাহী জিনিসগুলো কী দিয়ে তৈরি?",
+        "answer": "মাটি",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0720",
+        "q_type": "Existence",
+        "question": "ভাতের ওপরে কি কোনো কাঁচা মরিচ রাখা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0720",
+        "q_type": "Counting",
+        "question": "ভাতের ওপরে কয়টি কাঁচা মরিচ রাখা আছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0720",
+        "q_type": "Attribute",
+        "question": "থালিতে থাকা ভাত কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_2005",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি ১ টি ভ্যান দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2005",
+        "q_type": "Counting",
+        "question": "ছবিতে কয়টি ছাগল দেখা যাচ্ছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2005",
+        "q_type": "Attribute",
+        "question": "ছাগলটি কী খাচ্ছে?",
+        "answer": "সবুজ ঘাস",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_2005",
+        "q_type": "Attribute",
+        "question": "পটভূমির বাড়িটির দেয়াল কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0817",
+        "q_type": "Attribute",
+        "question": "মাটিতে বিছানো টমেটোগুলো কোন রঙের?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0817",
+        "q_type": "Existence",
+        "question": "নারীর হাতে কি কোনো ধাতব পাত্র আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0817",
+        "q_type": "Counting",
+        "question": "দৃশ্যে কয়জন নারী বসে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0817",
+        "q_type": "Attribute",
+        "question": "নারীটি সরাসরি কোন দিকে তাকিয়ে আছে?",
+        "answer": "ক্যামেরার দিকে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1824",
+        "q_type": "Attribute",
+        "question": "নৌকাটি কী দিয়ে তৈরি?",
+        "answer": "কাঠ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1824",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি ১ টি বিস্তীর্ণ নদী দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1824",
+        "q_type": "Attribute",
+        "question": "গাছের অন্ধকার সারিটি কোন দিকে দেখা যাচ্ছে?",
+        "answer": "ডানদিকে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0626",
+        "q_type": "Attribute",
+        "question": "ত্রিপল কোন রঙের?",
+        "answer": "নীল ও লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0626",
+        "q_type": "Existence",
+        "question": "ঝুড়িতে কি বেগুন আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0626",
+        "q_type": "Attribute",
+        "question": "কাঁচাবাজারে কারা শাকসবজি নিয়ে বসে আছে?",
+        "answer": "পুরুষ বিক্রেতারা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0409",
+        "q_type": "Attribute",
+        "question": "সিএনজিটি কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0409",
+        "q_type": "Attribute",
+        "question": "লোকটির পরনের শার্টটি কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0409",
+        "q_type": "Existence",
+        "question": "নিচে কি অন্য একজনের পা ও জুতা দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0456",
+        "q_type": "OCR",
+        "question": "পিলারে হলুদ রঙে কী লেখা আছে?",
+        "answer": "বীর চট্টলা",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0456",
+        "q_type": "Attribute",
+        "question": "তরুণটি কোন রঙের শার্ট পরে আছে?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0456",
+        "q_type": "Counting",
+        "question": "পিলারের নিচে কয়জন তরুণ বসে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0080",
+        "q_type": "Counting",
+        "question": "বাঁশের সাঁকোয় কয়জন পুরুষ দাঁড়িয়ে আছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0080",
+        "q_type": "Attribute",
+        "question": "সাঁকোর বামে থাকা নৌকাগুলো কোন রঙের?",
+        "answer": "লাল-নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0080",
+        "q_type": "Existence",
+        "question": "সাঁকোতে কি কোনো ব্যানার ঝুলছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0080",
+        "q_type": "Existence",
+        "question": "সাঁকোর নিচে কী দেখা যাচ্ছে?",
+        "answer": "কচুরিপানা",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1885",
+        "q_type": "Attribute",
+        "question": "জামরুল ফলগুলো কোন রঙের?",
+        "answer": "লালচে-গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1885",
+        "q_type": "Existence",
+        "question": "ছবিতে কি কোনো বাটি দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1885",
+        "q_type": "Attribute",
+        "question": "বাটিটি কোন রঙের তক্তার ওপর রাখা হয়েছে?",
+        "answer": "সাদা কাঠের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0844",
+        "q_type": "Attribute",
+        "question": "নারীটির শাড়ি কোন রঙের?",
+        "answer": "গোলাপি ও সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0844",
+        "q_type": "Existence",
+        "question": "গাছের গোড়ায় কি খড় স্তূপ করে রাখা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0844",
+        "q_type": "Counting",
+        "question": "রাস্তায় কয়জন নারী হাঁস তাড়িয়ে নিয়ে যাচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0844",
+        "q_type": "Attribute",
+        "question": "গ্রামীণ রাস্তাটি কেমন ছিল?",
+        "answer": "কুয়াশাচ্ছন্ন",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0844",
+        "q_type": "Reasoning",
+        "question": "রাস্তার চারপাশের ঘন কুয়াশা দেখে এটি কোন ঋতুর দৃশ্য মনে হয়?",
+        "answer": "শীতকাল",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0368",
+        "q_type": "Counting",
+        "question": "সমুদ্রসৈকতের ভেজা বালিতে কয়জন মানুষ হেঁটে আসছে?",
+        "answer": "৩ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0368",
+        "q_type": "Existence",
+        "question": "বালিতে কি আকাশ ও সূর্যের প্রতিফলন দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0368",
+        "q_type": "Attribute",
+        "question": "ছবির পটভূমিতে ডানে কী আছে?",
+        "answer": "বহুতল ভবন",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0051",
+        "q_type": "Attribute",
+        "question": "লম্বা কালো রঙের নৌকাটির ছাউনিটি কী দিয়ে তৈরি?",
+        "answer": "খড়ের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0051",
+        "q_type": "Existence",
+        "question": "নদীতে কি কোনো নীল রঙের বোট নোঙর করা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0051",
+        "q_type": "Existence",
+        "question": "ছবিতে সাগর দেখা যাচ্ছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0333",
+        "q_type": "Attribute",
+        "question": "ব্যক্তির পরনের প্যান্ট কোন রঙের?",
+        "answer": "কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0333",
+        "q_type": "Existence",
+        "question": "ঝাঁপ দেওয়া ব্যক্তির গায়ে কি শার্ট আছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0333",
+        "q_type": "Reasoning",
+        "question": "গাছপালার প্রতিবিম্ব কোথায় দেখা যাচ্ছে?",
+        "answer": "পানির ওপর",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0333",
+        "q_type": "Counting",
+        "question": "কয়জন ব্যক্তি জলাশয়ে ঝাঁপ দিচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1272",
+        "q_type": "Attribute",
+        "question": "নারীর পরনের শাড়ি কোন রঙের?",
+        "answer": "লাল ও হলুদ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1272",
+        "q_type": "Existence",
+        "question": "কনের কপালে কি সিঁদুর আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1272",
+        "q_type": "Attribute",
+        "question": "খাবারের থালা ও বাটিগুলো কীসের তৈরি?",
+        "answer": "কাঁসার",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1272",
+        "q_type": "Counting",
+        "question": "টেবিলে কয়জন নারী বসে খাবার খাচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1147",
+        "q_type": "Existence",
+        "question": "ডানে কি স্তূপ করে রাখা তরমুজ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1147",
+        "q_type": "Attribute",
+        "question": "দৃশ্যটি দিনের নাকি রাতের বেলার?",
+        "answer": "রাতের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1147",
+        "q_type": "Reasoning",
+        "question": "দোকানগুলোতে কী ধরনের আলো জ্বলছে?",
+        "answer": "বৈদ্যুতিক আলো",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0211",
+        "q_type": "Attribute",
+        "question": "ধানক্ষেত কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0211",
+        "q_type": "Existence",
+        "question": "ছবিতে কি কোনো মাটির পথ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0211",
+        "q_type": "Attribute",
+        "question": "ধানক্ষেতের মাঝের নদীটি কেমন?",
+        "answer": "সরু",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0431",
+        "q_type": "Existence",
+        "question": "গামলাটিতে কি মাছ রাখা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0431",
+        "q_type": "Attribute",
+        "question": "ধাতব গামলাটির আকৃতি কেমন?",
+        "answer": "বৃত্তাকার",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0431",
+        "q_type": "Attribute",
+        "question": "গামলাটি কোথায় রাখা আছে?",
+        "answer": "মেঝের ওপর",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1659",
+        "q_type": "Attribute",
+        "question": "যুবকটির পরনের টি-শার্টটি কোন রঙের?",
+        "answer": "মেরুন",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1659",
+        "q_type": "Attribute",
+        "question": "রাস্তায় চলতে থাকা ভ্যানগাড়িটি কোন রঙের?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1659",
+        "q_type": "Existence",
+        "question": "রাস্তার বামে কি কোনো বাড়ি দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1659",
+        "q_type": "Counting",
+        "question": "ছবিতে কয়টি ভ্যান দেখা যাচ্ছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0747",
+        "q_type": "OCR",
+        "question": "সাইনবোর্ডে কোন শিক্ষাপ্রতিষ্ঠানের নাম লেখা আছে?",
+        "answer": "রাজা সূর্যকুমার ইনস্টিটিউশন",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0747",
+        "q_type": "Attribute",
+        "question": "ভবনের মাঝখানের সাইনবোর্ডটি কোন রঙের?",
+        "answer": "হলুদ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0747",
+        "q_type": "Existence",
+        "question": "ভবনের সামনে কি কোনো সীমানা প্রাচীর আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0304",
+        "q_type": "Counting",
+        "question": "নৌকার ছাদে কয়জন ব্যক্তি নামাজ পড়ছে?",
+        "answer": "৫ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0304",
+        "q_type": "Attribute",
+        "question": "নামাজরত ব্যক্তিদের কোন অবস্থায় দেখা যাচ্ছে?",
+        "answer": "রুকু অবস্থায়",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0304",
+        "q_type": "Existence",
+        "question": "পানিতে কি নৌকার প্রতিচ্ছবি দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1620",
+        "q_type": "Counting",
+        "question": "ভ্যান গাড়িতে নীল রঙের বড় ড্রাম কয়টি আছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1620",
+        "q_type": "Attribute",
+        "question": "ড্রামে ভর্তি থাকা লাউগুলো কী ধরনের?",
+        "answer": "কাঁচা লাউ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1620",
+        "q_type": "Existence",
+        "question": "রাস্তার পাশে কি ১ টি বড় জলাশয় দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1118",
+        "q_type": "Attribute",
+        "question": "সাঁকোটি কী দিয়ে তৈরি করা হয়েছে?",
+        "answer": "বাঁশ দিয়ে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1118",
+        "q_type": "Existence",
+        "question": "জলাশয়ের ওপর কি কোনো সাঁকো বা সেতু আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1118",
+        "q_type": "Attribute",
+        "question": "সাঁকোর নিচে এবং চারপাশে থাকা গাছপালা কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1846",
+        "q_type": "Attribute",
+        "question": "কাজুবাদাম ফলগুলো কোন রঙের?",
+        "answer": "হলুদ ও লালচে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1846",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি সবুজ ঘাসযুক্ত মাঠ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1846",
+        "q_type": "Attribute",
+        "question": "সংযুক্ত কাজুবাদামের বীজগুলো কোন রঙের?",
+        "answer": "ধূসর",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1149",
+        "q_type": "Attribute",
+        "question": "পাত্রটি কী দিয়ে তৈরি করা হচ্ছে?",
+        "answer": "কাদা মাটি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1149",
+        "q_type": "Attribute",
+        "question": "কারিগর তাঁর অন্য হাতে কী ব্যবহার করছে?",
+        "answer": "কাঠের সরঞ্জাম",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1149",
+        "q_type": "Existence",
+        "question": "কারিগরের চারপাশে কি কাঠের তক্তা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1446",
+        "q_type": "Existence",
+        "question": "রাস্তার পাশে কি গাছ আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1446",
+        "q_type": "Attribute",
+        "question": "রাস্তার পাশে থাকা গাছটি কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1446",
+        "q_type": "Counting",
+        "question": "কয়জন পথচারীকে ছাতা মাথায় দিয়ে রাস্তা পার হতে দেখা যাচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1446",
+        "q_type": "Reasoning",
+        "question": "রাস্তাটি ভেজা থাকার কারণ কী?",
+        "answer": "বৃষ্টি",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1855",
+        "q_type": "Counting",
+        "question": "প্লেটে কয়টি পাটিসাপটা সাজিয়ে রাখা হয়েছে?",
+        "answer": "চারটি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1855",
+        "q_type": "Attribute",
+        "question": "প্লেটটি কীসের তৈরি টেবিলের ওপর রাখা আছে?",
+        "answer": "কাঠের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1855",
+        "q_type": "Existence",
+        "question": "প্লেটের পাশে কি কোনো কাঁটাচামচ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0537",
+        "q_type": "Attribute",
+        "question": "নৌকায় বসা নারীটির পোশাক কোন রঙের?",
+        "answer": "হলুদ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0537",
+        "q_type": "Attribute",
+        "question": "পানি থেকে তোলা শাপলা ফুলগুলো কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0537",
+        "q_type": "Existence",
+        "question": "দৃশ্যের পটভূমিতে কি মেঘলা আকাশ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0537",
+        "q_type": "Attribute",
+        "question": "নারীটি যে নৌকায় বসে আছে সেটি কীসের তৈরি?",
+        "answer": "কাঠের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0567",
+        "q_type": "Counting",
+        "question": "বাসের সামনে সবুজ রঙের অংশে কয়টি সাদা তারা আঁকা?",
+        "answer": "৪ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0567",
+        "q_type": "OCR",
+        "question": "বাসের সামনের কাঁচের ওপর বড় করে কী লেখা রয়েছে?",
+        "answer": "কোমল মিনিবাস সার্ভিস",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0567",
+        "q_type": "Attribute",
+        "question": "সামনের গাড়িটি কোন রঙের?",
+        "answer": "হলুদ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0567",
+        "q_type": "Attribute",
+        "question": "বাসের উপরে কোন রঙ?",
+        "answer": "লাল সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_2034",
+        "q_type": "Attribute",
+        "question": "থালাটি কী আকৃতির?",
+        "answer": "গোল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_2034",
+        "q_type": "Counting",
+        "question": "থালার মাঝখানে কয় বাটি সাদা ভাত আছে?",
+        "answer": "এক বাটি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2034",
+        "q_type": "Existence",
+        "question": "থালার পাশে কি কোনো সিরামিকের বয়াম আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2034",
+        "q_type": "Attribute",
+        "question": "টেবিলটি কী উপাদান দিয়ে তৈরি?",
+        "answer": "মার্বেল পাথর",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1967",
+        "q_type": "Existence",
+        "question": "মাঠের চারপাশে কি বৈদ্যুতিক খুঁটি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1967",
+        "q_type": "Attribute",
+        "question": "মাঠের সামনের অংশে কী দেখা যাচ্ছে?",
+        "answer": "ঘন ঘাস",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1967",
+        "q_type": "Reasoning",
+        "question": "তরুণরা মাঠের কোন অংশে খেলাধুলা করছে?",
+        "answer": "দূরবর্তী অংশে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1299",
+        "q_type": "Counting",
+        "question": "পথ ধরে কয়জন ব্যক্তি হেঁটে যাচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1299",
+        "q_type": "Attribute",
+        "question": "গাছটিতে কোন রঙের ফুল ফুটেছে?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1299",
+        "q_type": "Existence",
+        "question": "আকাশে কি মৃদু সূর্য দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1299",
+        "q_type": "Attribute",
+        "question": "চারপাশের পরিবেশ কেমন?",
+        "answer": "কিছুটা কুয়াশাচ্ছন্ন",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0703",
+        "q_type": "Counting",
+        "question": "ভাতের পাশে কয়টি বাটিতে তরকারি রাখা আছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0703",
+        "q_type": "Attribute",
+        "question": "খাবারটি কেমন নকশাযুক্ত থালায় পরিবেশন করা হয়েছে?",
+        "answer": "ফুলের নকশাযুক্ত",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0703",
+        "q_type": "Existence",
+        "question": "থালায় ভাতের সাথে কি লেবুর টুকরো রাখা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1239",
+        "q_type": "Attribute",
+        "question": "ব্যক্তিটির প্যান্ট কোন রঙের?",
+        "answer": "খাকি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1239",
+        "q_type": "Existence",
+        "question": "হ্রদে কি কোনো ভাসমান সেতু আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1239",
+        "q_type": "Counting",
+        "question": "সিঁড়ি দিয়ে কয়জন ব্যক্তি নিচে নামছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1239",
+        "q_type": "Attribute",
+        "question": "হ্রদের পানি কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0558",
+        "q_type": "Attribute",
+        "question": "ঘোড়াটির গায় কোন রঙের?",
+        "answer": "বাদামি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0558",
+        "q_type": "Counting",
+        "question": "প্রান্তরটিতে কয়টি ঘোড়া দেখা যাচ্ছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0558",
+        "q_type": "Existence",
+        "question": "ঘোড়াটির পিঠে কী বসে আছে?",
+        "answer": "কালো কাক",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0558",
+        "q_type": "Reasoning",
+        "question": "ঘোড়াটি শুষ্ক প্রান্তরে কী করছে?",
+        "answer": "ঘাস খাচ্ছে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0237",
+        "q_type": "Attribute",
+        "question": "ভবনটি কত তলা?",
+        "answer": "তিনতলা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0237",
+        "q_type": "Reasoning",
+        "question": "সবুজ মাঠে তরুণরা কী খেলছে?",
+        "answer": "ফুটবল",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0237",
+        "q_type": "Existence",
+        "question": "ভবনে কি কোনো ব্যানার আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0276",
+        "q_type": "OCR",
+        "question": "পেছনের সাইনবোর্ডে কী লেখা আছে?",
+        "answer": "টাঙ্গাইল সদর থানা",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0276",
+        "q_type": "Counting",
+        "question": "মাঝখানে পাঞ্জাবি পরা কয়জন পুরুষ আছে?",
+        "answer": "৩ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0276",
+        "q_type": "Attribute",
+        "question": "পেছনের সাইনবোর্ড কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0276",
+        "q_type": "Reasoning",
+        "question": "মাঝের ৩ জন কে পুলিশ কী করছে?",
+        "answer": "আটক",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1359",
+        "q_type": "Attribute",
+        "question": "নৌকাটি কীসের তৈরি?",
+        "answer": "কাঠের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1359",
+        "q_type": "Existence",
+        "question": "নদীর ওপারে গাছপালা ছাড়া আর কী দেখা যাচ্ছে?",
+        "answer": "ঘরবাড়ি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1359",
+        "q_type": "Attribute",
+        "question": "আকাশে কিসের আভা আছে?",
+        "answer": "সূর্যাস্তের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1136",
+        "q_type": "Attribute",
+        "question": "নকশিকাঁথাটির মূল কাপড় কোন রঙের?",
+        "answer": "কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1136",
+        "q_type": "Existence",
+        "question": "কাপড়ের মাঝখানে কি কোনো চারকোনা ফ্রেম আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1136",
+        "q_type": "Attribute",
+        "question": "সুতো দিয়ে কাপড়ে কী ধরণের নকশা ফুটিয়ে তোলা হয়েছে?",
+        "answer": "জ্যামিতিক ও ফুলের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1897",
+        "q_type": "Attribute",
+        "question": "ডালে ঝুলন্ত কামরাঙ্গাগুলো কোন রঙের?",
+        "answer": "হলুদ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1897",
+        "q_type": "Existence",
+        "question": "ব্যাকগ্রাউন্ডে কি নীল আকাশ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1897",
+        "q_type": "Attribute",
+        "question": "ফলগুলোর গায়ে কী পড়ছে?",
+        "answer": "সূর্যের আলো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0620",
+        "q_type": "Counting",
+        "question": "সরিষা খেতের মাঝখানে কয়জন যুবক দাঁড়িয়ে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0620",
+        "q_type": "Attribute",
+        "question": "যুবকের গায়ে থাকা চাদরটি কোন রঙের?",
+        "answer": "বেগুনি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0620",
+        "q_type": "Existence",
+        "question": "যুবকের গায়ে কি চাদর আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1878",
+        "q_type": "Attribute",
+        "question": "ঝুলতে থাকা আমগুলো কোন রঙের?",
+        "answer": "কাঁচা সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1878",
+        "q_type": "Existence",
+        "question": "গাছের ডালে কী ঝুলতে দেখা যাচ্ছে?",
+        "answer": "আম",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1878",
+        "q_type": "Existence",
+        "question": "আকাশ দেখা যাচ্ছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0501",
+        "q_type": "Attribute",
+        "question": "মঞ্চটি কোন ঘরে ভিতরে?",
+        "answer": "না",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0501",
+        "q_type": "Attribute",
+        "question": "বাউল শিল্পীটি কেমন মঞ্চে গান গাইছে?",
+        "answer": "রঙিন মঞ্চে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0501",
+        "q_type": "Counting",
+        "question": "মঞ্চে কয়জন বাউল শিল্পী গান গাইছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0501",
+        "q_type": "Attribute",
+        "question": "পুরো এলাকাটি কী দিয়ে সাজানো?",
+        "answer": "উজ্জ্বল আলো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1644",
+        "q_type": "Counting",
+        "question": "কড়াইয়ের ভিতরে কয়টি মিষ্টি ভাসছে?",
+        "answer": "৩ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1644",
+        "q_type": "Attribute",
+        "question": "পেছনে থাকা কেতলিটি কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1644",
+        "q_type": "Existence",
+        "question": "কড়াইয়ের পেছনে কি কোনো কেতলি দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1644",
+        "q_type": "Reasoning",
+        "question": "রসে ভেজা গোল গোল এই খাবারটির নাম কী?",
+        "answer": "মিষ্টি",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1037",
+        "q_type": "Attribute",
+        "question": "পেছনের পটভূমিতে থাকা সাইনবোর্ডটি কোন রঙের?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1037",
+        "q_type": "Counting",
+        "question": "কাঠের থালার ওপর কয়টি পিৎজা পরিবেশন করা হয়েছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1037",
+        "q_type": "Existence",
+        "question": "পিৎজার ওপর কি পেঁয়াজ এবং সসেজ আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1037",
+        "q_type": "Attribute",
+        "question": "পিৎজাটি কী আকারের থালার ওপর পরিবেশন করা হয়েছে?",
+        "answer": "গোল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1037",
+        "q_type": "OCR",
+        "question": "পেছনের লাল সাইনবোর্ডে সাদা অক্ষরে কী লেখা আছে?",
+        "answer": "স্ট্রিট চট্টলা",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1154",
+        "q_type": "Attribute",
+        "question": "শিশুটির পোশাক কোন রঙের?",
+        "answer": "কমলা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1154",
+        "q_type": "Attribute",
+        "question": "শিশুটি হাঁটছে?",
+        "answer": "না",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1154",
+        "q_type": "Attribute",
+        "question": "শিশুটির জুতো কোন রঙের?",
+        "answer": "হালকা নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1154",
+        "q_type": "Reasoning",
+        "question": "ব্যক্তিটি পানির মধ্যে কী ধরে আছে?",
+        "answer": "মাছ ধরার খাঁচা",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1273",
+        "q_type": "Attribute",
+        "question": "পটভূমির পর্দাটি কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1273",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি হলুদ গাঁদা ফুলের মালা ঝুলছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1273",
+        "q_type": "Counting",
+        "question": "মঞ্চে কয়জন নারী ছবি তোলার জন্য পোজ দিচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1273",
+        "q_type": "OCR",
+        "question": "রবীন্দ্রনাথ ঠাকুরের ছবির ওপরে লাল কালিতে কী লেখা আছে?",
+        "answer": "শত প্রণাম",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1540",
+        "q_type": "Counting",
+        "question": "ক্যানভাস পেইন্টিংটিতে কয়টি রিকশা দাঁড়িয়ে আছে?",
+        "answer": "৩ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1540",
+        "q_type": "Attribute",
+        "question": "রিকশাগুলোর পেছনে থাকা বড় গাছটির পাতা কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1540",
+        "q_type": "Existence",
+        "question": "পেইন্টিংটির বামে কি কোনো দালানের অংশবিশেষ দেখা যায়?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1322",
+        "q_type": "Counting",
+        "question": "সেখানে কয়টি কাঠের ঘর আছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1322",
+        "q_type": "Attribute",
+        "question": "গরুটির গায় কোন রঙের?",
+        "answer": "বাদামি ও সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1322",
+        "q_type": "Existence",
+        "question": "কাঠের ঘরের সামনে কে দাঁড়িয়ে আছে?",
+        "answer": "১ জন নারী",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1322",
+        "q_type": "Attribute",
+        "question": "চারপাশ কী দিয়ে ঢাকা?",
+        "answer": "ঘন কুয়াশায়",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1938",
+        "q_type": "Attribute",
+        "question": "নারীর শাড়ির পাড় কোন রঙের?",
+        "answer": "কমলা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1938",
+        "q_type": "Existence",
+        "question": "নারীটি এক হাতে কী ধরে আছে?",
+        "answer": "মোবাইল ফোন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1938",
+        "q_type": "Reasoning",
+        "question": "নারীর অন্য হাতটি কী স্পর্শ করে আছে?",
+        "answer": "গাছের লতা",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0644",
+        "q_type": "Existence",
+        "question": "ভিড়ে কি শিশুরা দাঁড়িয়ে আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0644",
+        "q_type": "Attribute",
+        "question": "ভিড়ের বেশিরভাগ মহিলার পরনে কী আছে?",
+        "answer": "শাড়ি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1372",
+        "q_type": "Attribute",
+        "question": "নৌকাটি কীসের তৈরি?",
+        "answer": "কাঠ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1372",
+        "q_type": "Attribute",
+        "question": "নদীর জল কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1372",
+        "q_type": "Existence",
+        "question": "পানিতে মাছ আছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0648",
+        "q_type": "Counting",
+        "question": "ভাতের ওপরে কয়টি ভাজা ইলিশ মাছের টুকরো রাখা আছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0648",
+        "q_type": "Attribute",
+        "question": "থালার কেন্দ্রে থাকা ভাত কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0648",
+        "q_type": "Counting",
+        "question": "থালার চারপাশে কয়টি ভিন্ন পদের ভর্তা সাজানো আছে?",
+        "answer": "পাঁচটি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0648",
+        "q_type": "Existence",
+        "question": "থালার কেন্দ্রে ভাতের সাথে কি কাঁচা মরিচ আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1071",
+        "q_type": "OCR",
+        "question": "প্রবেশদ্বারের ওপরে কোন সালটি লেখা আছে?",
+        "answer": "২০২৬",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1071",
+        "q_type": "Existence",
+        "question": "মেলার প্রবেশদ্বারের পেছনে কি কোনো বহুতল ভবন আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1071",
+        "q_type": "OCR",
+        "question": "প্রবেশদ্বারের ওপরে বাংলায় কোন মেলার নাম লেখা আছে?",
+        "answer": "বৈশাখী মেলা",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1071",
+        "q_type": "Attribute",
+        "question": "প্রবেশদ্বারটি সাজাতে মাটির কোন জিনিসটি ব্যবহার করা হয়েছে?",
+        "answer": "মাটির কলস",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1347",
+        "q_type": "Existence",
+        "question": "ছবির মাঝখানে কি ১ টি ধানের ক্ষেত আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1347",
+        "q_type": "Attribute",
+        "question": "বিস্তৃত ধানের ক্ষেতটি কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1347",
+        "q_type": "Existence",
+        "question": "ছবির সামনের অংশে ওপর থেকে কী ঝুলে আছে?",
+        "answer": "ডালপালা এবং পাতা",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1347",
+        "q_type": "Attribute",
+        "question": "দূরের গাছপালাগুলো কীভাবে দেখা যাচ্ছে?",
+        "answer": "আবছাভাবে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0082",
+        "q_type": "Existence",
+        "question": "মসজিদের ডানে কি বাংলাদেশের জাতীয় পতাকা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0082",
+        "q_type": "Counting",
+        "question": "মসজিদের বামে কয়টি মিনার দেখা যাচ্ছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0082",
+        "q_type": "Attribute",
+        "question": "মসজিদের সামনে অনেকে দাঁড়িয়ে আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0246",
+        "q_type": "Attribute",
+        "question": "টিনের ঘরগুলো কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0246",
+        "q_type": "Existence",
+        "question": "পেছনে কি লম্বা সুপারি গাছ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0246",
+        "q_type": "Attribute",
+        "question": "বেঞ্চ গুলো কিসের তৈরি?",
+        "answer": "কাঠ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0827",
+        "q_type": "Attribute",
+        "question": "ব্যক্তিটি মাথায় কী পরে আছে?",
+        "answer": "গামছা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0827",
+        "q_type": "Counting",
+        "question": "ভ্যানের ওপর কয়জন ব্যক্তি বসে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0827",
+        "q_type": "Existence",
+        "question": "পেছনে অন্য গাড়ি দেখা যাচ্ছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1383",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি কোনো মসজিদের মিনার দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1383",
+        "q_type": "Attribute",
+        "question": "জলাশয়ের তীরে থাকা ঘরবাড়িগুলো কী দিয়ে তৈরি?",
+        "answer": "ইটের ও টিনের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1383",
+        "q_type": "Attribute",
+        "question": "পটভূমিতে কী ধরনের আকাশ দৃশ্যমান?",
+        "answer": "মেঘলা আকাশ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0381",
+        "q_type": "Counting",
+        "question": "মাঠে কয়জন যুবক উপস্থিত আছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0381",
+        "q_type": "Attribute",
+        "question": "ডানে দাঁড়িয়ে থাকা যুবকটি কোন রঙের পোশাক পরে আছে?",
+        "answer": "আকাশি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0381",
+        "q_type": "Existence",
+        "question": "পেছনে কি নদী দেখা যাচ্ছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1041",
+        "q_type": "Counting",
+        "question": "সেখানে কয়টি প্লাস্টিকের বাটি আছে?",
+        "answer": "পাঁচটি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1041",
+        "q_type": "Attribute",
+        "question": "মাদুরটি কোন রঙের?",
+        "answer": "লাল ও কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1041",
+        "q_type": "Existence",
+        "question": "বাটিগুলোতে কি মুরগির মাংস আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1088",
+        "q_type": "Attribute",
+        "question": "টেবিলের ওপর থাকা কাপড়টি কোন রঙের?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1088",
+        "q_type": "Existence",
+        "question": "ছেলেটি কি কাঁচি দিয়ে কিছু কাটছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1088",
+        "q_type": "Counting",
+        "question": "উঁচুতে কয়জন বিক্রেতা বসে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1088",
+        "q_type": "Reasoning",
+        "question": "মসলার বৈয়াম ও কাঁচি দেখে এটি কিসের দোকান?",
+        "answer": "পানের দোকান",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1197",
+        "q_type": "Attribute",
+        "question": "বয়স্ক ব্যক্তিটির পাঞ্জাবির রং কেমন?",
+        "answer": "হালকা রঙের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1197",
+        "q_type": "Existence",
+        "question": "ব্যক্তিটির মাথায় কী আছে?",
+        "answer": "টুপি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1197",
+        "q_type": "Existence",
+        "question": "দোকানের বাইরে কি কোনো গাছপালা দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0118",
+        "q_type": "Attribute",
+        "question": "কোলে থাকা শিশুটির চুল কেমন?",
+        "answer": "কোঁকড়ানো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0118",
+        "q_type": "Attribute",
+        "question": "শিশুর পোশাক কোন রঙের?",
+        "answer": "গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0118",
+        "q_type": "Attribute",
+        "question": "ব্যক্তির টি-শার্টে কেমন নকশা আছে?",
+        "answer": "স্ট্রাইপ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1532",
+        "q_type": "Existence",
+        "question": "পেছনের ব্যাকগ্রাউন্ডে কি কোনো সাদা তাক আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1532",
+        "q_type": "Attribute",
+        "question": "ঐতিহ্যবাহী লণ্ঠনগুলো কিসের ওপর সাজানো আছে?",
+        "answer": "বোনা ম্যাটের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1532",
+        "q_type": "Attribute",
+        "question": "লণ্ঠনগুলোতে কিসের আলপনা ফুটিয়ে তোলা হয়েছে?",
+        "answer": "ফুল ও পাতার",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1187",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি দূরে গাছের সারি দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1187",
+        "q_type": "Attribute",
+        "question": "নারীর হাতের চুড়ি কোন রঙের?",
+        "answer": "রুপালি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1187",
+        "q_type": "Attribute",
+        "question": "নারীর পরনের পোশাক কোন রঙের?",
+        "answer": "ফিরোজা ও সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0608",
+        "q_type": "Attribute",
+        "question": "বিতরণ করা বোতলের তরলটি কোন রঙের?",
+        "answer": "লালচে-গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0608",
+        "q_type": "Existence",
+        "question": "পাশে কি ১ টি পুরনো ভবন দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0608",
+        "q_type": "Counting",
+        "question": "সামরিক পোশাকে কয়জন পুরুষ বোতল বিতরণ করছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0608",
+        "q_type": "Attribute",
+        "question": "বোতল বিতরণকারী নারীর মাথায় কী আছে?",
+        "answer": "ক্যাপ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0608",
+        "q_type": "Reasoning",
+        "question": "সেনাবাহিনী ও কর্মকর্তাদের বোতল বিতরণ করার এই কার্যক্রমটি কীসের অংশ?",
+        "answer": "ত্রাণ বিতরণ",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0997",
+        "q_type": "Attribute",
+        "question": "নারীটির পরা শাড়ি কোন রঙের?",
+        "answer": "সবুজ ও গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0997",
+        "q_type": "Attribute",
+        "question": "নারীটি কান্না করছে?",
+        "answer": "না",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0997",
+        "q_type": "Reasoning",
+        "question": "বয়স্ক নারীটি হাত জোড় করে কী করছে?",
+        "answer": "প্রার্থনা করছে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1605",
+        "q_type": "Attribute",
+        "question": "নারীটির পরা শাড়ি কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1605",
+        "q_type": "Existence",
+        "question": "নারীটির হাতে কি লাঠি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1605",
+        "q_type": "Attribute",
+        "question": "মাঠের মাঝখানের পথটি কেমন?",
+        "answer": "সরু",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1427",
+        "q_type": "Attribute",
+        "question": "বাগানবিলাস ফুলগুলো কোন রঙের?",
+        "answer": "লালচে-গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1427",
+        "q_type": "Existence",
+        "question": "ছবিতে কি কোনো সরু লতা দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1427",
+        "q_type": "Attribute",
+        "question": "ছবির পটভূমিতে থাকা আকাশ কোন রঙের?",
+        "answer": "হালকা নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0932",
+        "q_type": "Counting",
+        "question": "দেয়ালের সামনে কয়জন কিশোর দাঁড়িয়ে বাঁশি বাজাচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0932",
+        "q_type": "Attribute",
+        "question": "দেয়ালের নিচের অংশটি কীসের?",
+        "answer": "মাটির",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0932",
+        "q_type": "Existence",
+        "question": "দেয়ালে কি কিশোরটির বাঁশি বাজানোর স্পষ্ট ছায়া পড়েছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1606",
+        "q_type": "Existence",
+        "question": "ছবিতে কি ১ টি জলাবনের দৃশ্য দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1606",
+        "q_type": "Attribute",
+        "question": "স্থির পানিতে প্রতিফলিত পাতা কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1606",
+        "q_type": "Attribute",
+        "question": "গাছগুলো পানিতে কীভাবে দাঁড়িয়ে আছে?",
+        "answer": "নিমজ্জিত অবস্থায়",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1606",
+        "q_type": "Existence",
+        "question": "ডানদিকের কোণে কি বড় গাছের ডালপালা দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0777",
+        "q_type": "Existence",
+        "question": "পাখার পাশে কি গোলাকার কাঠের পিঁড়ি দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0777",
+        "q_type": "Attribute",
+        "question": "ঐতিহ্যবাহী হাতপাখাগুলো কী দিয়ে তৈরি?",
+        "answer": "বাঁশ ও বেত",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0777",
+        "q_type": "Counting",
+        "question": "ছবিতে কয়জন বিক্রেতা আংশিকভাবে দৃশ্যমান?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1785",
+        "q_type": "OCR",
+        "question": "লাল কাঠের কাঠামোর ওপর বাংলায় কী লেখা আছে?",
+        "answer": "চারুকলা রং উৎসব",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1785",
+        "q_type": "Attribute",
+        "question": "তরুণীর পরা জিন্সটি কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1785",
+        "q_type": "Existence",
+        "question": "সাজসজ্জার সামনে কি কোনো তরুণী দাঁড়িয়ে আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0986",
+        "q_type": "Counting",
+        "question": "সমুদ্র সৈকতে কয়জন ব্যক্তি শূন্যে লাফিয়ে উঠছেন?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0986",
+        "q_type": "Existence",
+        "question": "পানিতে কি সূর্যের আলোর প্রতিফলন দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0986",
+        "q_type": "Attribute",
+        "question": "উজ্জ্বল সূর্যটি দুই ব্যক্তির কোথায় অবস্থান করছে?",
+        "answer": "তাদের মাঝখানে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0986",
+        "q_type": "Attribute",
+        "question": "ছবিতে কীসের পটভূমি দেখা যাচ্ছে?",
+        "answer": "সূর্যাস্তের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0341",
+        "q_type": "Attribute",
+        "question": "মাটির ঢিবির ওপর হাঁটতে থাকা তরুণের শার্ট কোন রঙের?",
+        "answer": "গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0341",
+        "q_type": "Counting",
+        "question": "ঝোপের আড়ালে কয়জন শিশু আছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0341",
+        "q_type": "Attribute",
+        "question": "ডানে দাঁড়িয়ে থাকা বৃদ্ধ কী পরে আছে?",
+        "answer": "লুঙ্গি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0341",
+        "q_type": "Existence",
+        "question": "চারপাশে কি শুকনো পাতা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0192",
+        "q_type": "Attribute",
+        "question": "সামনের সারির ব্যক্তিদের পোশাক কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0192",
+        "q_type": "Existence",
+        "question": "সামনের সারিতে কি কোনো চশমা পরা মানুষ আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0192",
+        "q_type": "Reasoning",
+        "question": "মানুষ দুহাত তুলে কী করছে?",
+        "answer": "মোনাজাত করছে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1108",
+        "q_type": "Attribute",
+        "question": "পথচারীরা কোন ধরনের রাস্তা দিয়ে হেঁটে যাচ্ছে?",
+        "answer": "মাটির রাস্তা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1108",
+        "q_type": "Attribute",
+        "question": "নারীদের মাথায় কী আছে?",
+        "answer": "পুজোর ডালা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1108",
+        "q_type": "Existence",
+        "question": "রাস্তার দুই পাশে কি বাঁশের বেড়া দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1128",
+        "q_type": "Attribute",
+        "question": "পেছনে টাঙানো শামিয়ানা কোন রঙের?",
+        "answer": "নীল ও সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1128",
+        "q_type": "Existence",
+        "question": "বাজারে কি অস্থায়ী দোকানপাট আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1128",
+        "q_type": "Reasoning",
+        "question": "মাটিতে বসা বিক্রেতাটি কী বিক্রি করছে?",
+        "answer": "পান পাতা",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0512",
+        "q_type": "Existence",
+        "question": "এখানে কি খেলা হচ্ছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0512",
+        "q_type": "Counting",
+        "question": "মাঝখানে কয়জন ব্যক্তি বসে আছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0512",
+        "q_type": "Existence",
+        "question": "পেছনে গরু দেখা যাচ্ছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0948",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি তালগাছ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0948",
+        "q_type": "Attribute",
+        "question": "মানুষেরা কেমন দেয়ালের ওপর বসে আছে?",
+        "answer": "নিচু",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0948",
+        "q_type": "Attribute",
+        "question": "মাঠটি কী দিয়ে ভরা?",
+        "answer": "ঘাস ও লতাপাতা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0948",
+        "q_type": "Counting",
+        "question": "মাঠে কয়জন মানুষ দাঁড়িয়ে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0376",
+        "q_type": "Attribute",
+        "question": "শিশুটির পরনে কোন রঙের টপস আছে?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0376",
+        "q_type": "Counting",
+        "question": "মাঠের মাটির পথ দিয়ে কয়জন হাত ধরে হাঁটছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0376",
+        "q_type": "Existence",
+        "question": "পেছনে কি ঘরবাড়ি ও গাছ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0376",
+        "q_type": "Reasoning",
+        "question": "ছবিটি দিনের কোন সময়ের দৃশ্য?",
+        "answer": "সূর্যাস্তের সময়",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_2022",
+        "q_type": "Attribute",
+        "question": "সাইনবোর্ডটির পটভূমি কোন রঙের?",
+        "answer": "কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_2022",
+        "q_type": "Counting",
+        "question": "সাইনবোর্ডের নিচের দিকে কয়টি কুমিরের চিত্র আঁকা হয়েছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2022",
+        "q_type": "Existence",
+        "question": "সাইনবোর্ডে কি কোনো মোরগের চিত্র আঁকা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1640",
+        "q_type": "Counting",
+        "question": "প্লেটে কয়টি পাটিসাপটা পিঠা সাজিয়ে রাখা হয়েছে?",
+        "answer": "পাঁচটি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1640",
+        "q_type": "Attribute",
+        "question": "প্লাস্টিকের পাত্রটি কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1640",
+        "q_type": "Existence",
+        "question": "নীল টেবিলক্লথের ওপর কি পুরো আয়োজনটি রাখা হয়েছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0695",
+        "q_type": "Attribute",
+        "question": "থালাটি কীসের তৈরি?",
+        "answer": "কাঁসার",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0695",
+        "q_type": "Attribute",
+        "question": "হাতটিতে কোন রঙের চুড়ি দেখা যাচ্ছে?",
+        "answer": "লাল ও সোনালি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0695",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি সবুজ গাছপালা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0825",
+        "q_type": "Attribute",
+        "question": "কেউ দাঁড়িয়ে আছে?",
+        "answer": "না",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0825",
+        "q_type": "Reasoning",
+        "question": "ছবিতে জনসমাবেশটি কীভাবে বসে আছে?",
+        "answer": "সারিবদ্ধভাবে নামাজে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0825",
+        "q_type": "Attribute",
+        "question": "নামাজে বসা লোকদের পরনে কেমন পোশাক আছে?",
+        "answer": "বিভিন্ন রঙের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0202",
+        "q_type": "OCR",
+        "question": "পেছনের ব্যানারে মাঝখানে কী লেখা আছে?",
+        "answer": "মত বিনিময় সভা",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0202",
+        "q_type": "Counting",
+        "question": "সামনে টেবিলে কয়জন পুরুষ বসে আছে?",
+        "answer": "৫ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0202",
+        "q_type": "Existence",
+        "question": "টেবিলের ওপর কি মোবাইল আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0202",
+        "q_type": "Counting",
+        "question": "ডানদিকে কয়জন নারী দাঁড়িয়ে আছে?",
+        "answer": "৩ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0111",
+        "q_type": "Attribute",
+        "question": "উড়ালসেতুর নিচের রাস্তাটি কেমন?",
+        "answer": "কর্দমাক্ত",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0111",
+        "q_type": "Existence",
+        "question": "বিদ্যুতের খুঁটির পাশে কী স্তূপ করে রাখা হয়েছে?",
+        "answer": "টায়ার",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0842",
+        "q_type": "Attribute",
+        "question": "সেতুটি কী দিয়ে তৈরি?",
+        "answer": "বাঁশ দিয়ে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0842",
+        "q_type": "Attribute",
+        "question": "খালের দুই পাশের গাছপালার রং কেমন?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0842",
+        "q_type": "Existence",
+        "question": "খালের পানিতে কি কচুরিপানা ভাসছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0842",
+        "q_type": "Attribute",
+        "question": "দূরের আকাশ কেমন দেখাচ্ছে?",
+        "answer": "কুয়াশাচ্ছন্ন",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0883",
+        "q_type": "Attribute",
+        "question": "চুড়িগুলো রাখা স্ট্যান্ডটি কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0883",
+        "q_type": "Attribute",
+        "question": "চুড়ি স্পর্শ করা নারীর পোশাক কোন রঙের?",
+        "answer": "গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0883",
+        "q_type": "Existence",
+        "question": "স্ট্যান্ডটি কি ধাতব তৈরি?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0390",
+        "q_type": "Counting",
+        "question": "কাঁচা রাস্তা ধরে কয়জন পুরুষ যাচ্ছে?",
+        "answer": "৩ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0390",
+        "q_type": "Attribute",
+        "question": "রাস্তার দুপাশে থাকা ঘাস কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0390",
+        "q_type": "Existence",
+        "question": "তারা কি ফুটবল খেলছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1767",
+        "q_type": "Counting",
+        "question": "দৃশ্যটিতে মোট কয়টি মাটির পাত্র আছে?",
+        "answer": "৩ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1767",
+        "q_type": "Existence",
+        "question": "বড় পাত্রের পান্তা ভাতে কি কাঁচা মরিচ আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1767",
+        "q_type": "Attribute",
+        "question": "বড় পাত্রটিতে ধনেপাতা ও কাঁচা মরিচ দিয়ে কী সাজানো আছে?",
+        "answer": "পান্তা ভাত",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0969",
+        "q_type": "Attribute",
+        "question": "নারীর গায়ে জড়ানো ওড়নাটি কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0969",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি কোনো সিএনজি দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0969",
+        "q_type": "Attribute",
+        "question": "রিকশাচালকটি কার দিকে তাকিয়ে আছে?",
+        "answer": "ক্যামেরার দিকে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0969",
+        "q_type": "Counting",
+        "question": "দৃশ্যটিতে কয়জন রিকশাচালক আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1482",
+        "q_type": "Attribute",
+        "question": "শাড়িটি কোন রঙের?",
+        "answer": "উজ্জ্বল গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1482",
+        "q_type": "Reasoning",
+        "question": "এটি কি নকশি কাঁথা?",
+        "answer": "হ্যাঁ",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1482",
+        "q_type": "Attribute",
+        "question": "শাড়িতে নকশা করতে কোন রঙের সুতো ব্যবহার করা হয়েছে?",
+        "answer": "সাদা সুতো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1482",
+        "q_type": "Existence",
+        "question": "কোন নারী বসে কাজ করছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0439",
+        "q_type": "Attribute",
+        "question": "ব্যাটসম্যানের টি-শার্ট কোন রঙের?",
+        "answer": "ধূসর",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0439",
+        "q_type": "Attribute",
+        "question": "উইকেটগুলো কী দিয়ে তৈরি?",
+        "answer": "ইট",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0439",
+        "q_type": "Existence",
+        "question": "রাস্তার ডানে কি বৈদ্যুতিক খুঁটি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0439",
+        "q_type": "Reasoning",
+        "question": "হাতে ব্যাট ও উইকেটের কাছে বল দেখে তারা কোন খেলা খেলছে?",
+        "answer": "ক্রিকেট",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0488",
+        "q_type": "Counting",
+        "question": "ঘরের সামনে কয়টি বালিশ শুকোতে দেওয়া হয়েছে?",
+        "answer": "৩ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0488",
+        "q_type": "Attribute",
+        "question": "ঘরের চালের ত্রিপলটি কোন রঙের?",
+        "answer": "আকাশি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0488",
+        "q_type": "Existence",
+        "question": "ঘরের খোলা দরজার ভেতর মাটির মেঝেতে কি কোনো হাঁড়ি দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0677",
+        "q_type": "Attribute",
+        "question": "থালার মাঝখানে কী আছে?",
+        "answer": "সবজি খিচুড়ি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0677",
+        "q_type": "Existence",
+        "question": "থালায় কি ডিমের অমলেট আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0677",
+        "q_type": "Attribute",
+        "question": "থালার পাশে কোন রঙের ফুল দেখা যাচ্ছে?",
+        "answer": "গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0065",
+        "q_type": "Counting",
+        "question": "মাটির পথ দিয়ে কয়জন মানুষ হাঁটছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0065",
+        "q_type": "Existence",
+        "question": "রাস্তার পাশে কি বাঁশের বেড়া আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0065",
+        "q_type": "Attribute",
+        "question": "ছবির বাম কোণে কী দেখা যাচ্ছে?",
+        "answer": "গাছের ডাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0065",
+        "q_type": "Existence",
+        "question": "নদী দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1450",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি মেঘাচ্ছন্ন আকাশ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1450",
+        "q_type": "Attribute",
+        "question": "গাছপালা কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1450",
+        "q_type": "Attribute",
+        "question": "সিঁড়িটি কী দিয়ে তৈরি?",
+        "answer": "কংক্রিট",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1450",
+        "q_type": "Counting",
+        "question": "কয়জন ছেলে শূন্যে লাফ দিচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0015",
+        "q_type": "Counting",
+        "question": "সিলিংয়ে কয়টি সাদা পাখা দেখা যাচ্ছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0015",
+        "q_type": "Attribute",
+        "question": "ছবিটি কি খোলা আকাশের নিচে তোলা?",
+        "answer": "না",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0015",
+        "q_type": "Attribute",
+        "question": "সামনে থাকা টেবিলটি কোন রঙের?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0015",
+        "q_type": "Existence",
+        "question": "লাল টেবিলের ওপর কি ১ টি মোবাইল আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0015",
+        "q_type": "Reasoning",
+        "question": "শ্রেণিকক্ষে শিক্ষার্থীরা ক্যামেরার দিকে হাত তুলে কী করছে?",
+        "answer": "পোজ দিচ্ছে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1135",
+        "q_type": "Attribute",
+        "question": "নকশিকাঁথার মূল কাপড়টি কোন রঙের?",
+        "answer": "উজ্জ্বল হলুদ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1135",
+        "q_type": "Existence",
+        "question": "কাপড়টিতে কি পাতার মোটিফ আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1135",
+        "q_type": "Attribute",
+        "question": "নকশিকাঁথাটি তৈরিতে কোন সূক্ষ্ম স্টিচ ব্যবহার করা হয়েছে?",
+        "answer": "ক্রস-স্টিচ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0693",
+        "q_type": "Attribute",
+        "question": "বাটিতে থাকা ঘুগনি কোন রঙের?",
+        "answer": "হলুদ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0693",
+        "q_type": "Existence",
+        "question": "থালায় কি ডিমের কষা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0693",
+        "q_type": "Counting",
+        "question": "খাবারের থালায় কয়টি কাঁচের গ্লাস দেখা যাচ্ছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0248",
+        "q_type": "Attribute",
+        "question": "মানুষ কিসের ওপর বসে আছে?",
+        "answer": "মাদুরে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0248",
+        "q_type": "Counting",
+        "question": "পেছনে কয়টি গোলপোস্ট দেখা যাচ্ছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0248",
+        "q_type": "Attribute",
+        "question": "কারো পায়ে জুতা আছে?",
+        "answer": "না",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0248",
+        "q_type": "Reasoning",
+        "question": "মানুষেরা কেন বসে আছে?",
+        "answer": "ঈদের নামাজ পড়তে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1060",
+        "q_type": "Attribute",
+        "question": "থালার মাঝখানে কী আছে?",
+        "answer": "সাদা ভাত",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1060",
+        "q_type": "Attribute",
+        "question": "থালাটি কীসের তৈরি?",
+        "answer": "স্টিলের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1060",
+        "q_type": "Existence",
+        "question": "থালায় কি মাছ ভাজা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0765",
+        "q_type": "Counting",
+        "question": "জলাশয়ে কয়জন যুবক মাছ ধরছে?",
+        "answer": "৪ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0765",
+        "q_type": "Attribute",
+        "question": "যুবকদের সামনে কী ধরনের পাত্র রাখা আছে?",
+        "answer": "ধাতব",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0765",
+        "q_type": "Existence",
+        "question": "পানির ওপর কি ছোট ছোট মাছ ভেসে আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1920",
+        "q_type": "Counting",
+        "question": "জলাশয়ের নৌকায় কয়জন ব্যক্তি আছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1920",
+        "q_type": "Attribute",
+        "question": "জাল গুছানো ব্যক্তির শার্ট কোন রঙের?",
+        "answer": "বেগুনি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1920",
+        "q_type": "Existence",
+        "question": "জলাশয়টি কি পদ্মপাতায় ভরা?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1413",
+        "q_type": "Attribute",
+        "question": "শাপলা ফুলের পাপড়ি কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1413",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি টব দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1413",
+        "q_type": "Attribute",
+        "question": "ফুলের বাইরের অংশটি কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0434",
+        "q_type": "Attribute",
+        "question": "রিকশা ভ্যানে থাকা তোশক কোন রঙের?",
+        "answer": "লাল-সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0434",
+        "q_type": "Existence",
+        "question": "রাস্তায় কি কোনো সবুজ সিএনজি দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0434",
+        "q_type": "Counting",
+        "question": "দৃশ্যটিতে কয়টি রিকশা ভ্যান আছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0434",
+        "q_type": "Reasoning",
+        "question": "তোশক এবং কার্টনটি কী দিয়ে বাঁধা হয়েছে?",
+        "answer": "দড়ি দিয়ে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0434",
+        "q_type": "OCR",
+        "question": "পেছনের খিলান গেটের সাইনবোর্ডে কোন কলেজের নাম লেখা আছে?",
+        "answer": "কে. বি. শহীদ জিয়াউর রহমান ডিগ্রি কলেজ",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1243",
+        "q_type": "Attribute",
+        "question": "তরুণের পরা শর্টসটি কোন রঙের?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1243",
+        "q_type": "Existence",
+        "question": "তরুণের চোখে কি কালো চশমা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1243",
+        "q_type": "Counting",
+        "question": "সমুদ্র সৈকতে কয়জন তরুণ দাঁড়িয়ে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1243",
+        "q_type": "Attribute",
+        "question": "টি-শার্টের ওপর পরা শার্টটি কোন রঙের ডোরাকাটা?",
+        "answer": "লাল ও সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0339",
+        "q_type": "Counting",
+        "question": "নদীতে কয়জন মাঝি আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0339",
+        "q_type": "Attribute",
+        "question": "নৌকাটি কী দিয়ে তৈরি?",
+        "answer": "কাঠের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0339",
+        "q_type": "Existence",
+        "question": "পেছনে কি কোনো পাহাড় দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0339",
+        "q_type": "Attribute",
+        "question": "নদীর পানি কেমন?",
+        "answer": "ঘোলাটে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1352",
+        "q_type": "Attribute",
+        "question": "নদীর ডান তীরের ঘরবাড়িগুলো কী উপাদান দিয়ে তৈরি?",
+        "answer": "কাঠের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1352",
+        "q_type": "Existence",
+        "question": "নদীর বামে কি কোনো ফেরি দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1352",
+        "q_type": "Attribute",
+        "question": "নদীর ওপর বিস্তৃত আকাশটি কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1352",
+        "q_type": "Counting",
+        "question": "নদীতে কয়টি বড় ফেরি চলাচল করছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1091",
+        "q_type": "Attribute",
+        "question": "মোড়াগুলো কী উপাদান দিয়ে তৈরি?",
+        "answer": "বাঁশ ও প্লাস্টিক",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1091",
+        "q_type": "Reasoning",
+        "question": "এই মোড়াগুলো সাধারণত কী কাজে ব্যবহার করা হয়?",
+        "answer": "বসার কাজে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1091",
+        "q_type": "Existence",
+        "question": "ছবিতে কি মোড়াগুলো স্তূপাকার করে রাখা হয়েছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0142",
+        "q_type": "Counting",
+        "question": "দৃশ্যে মোট কয়টি সাদা বক দেখতে পাওয়া যায়?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0142",
+        "q_type": "Attribute",
+        "question": "জেলেটি কিসের ওপর বসে মাছ ধরছে?",
+        "answer": "বাঁশের ভেলা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0142",
+        "q_type": "Existence",
+        "question": "পুকুরে কি কচুরিপানা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0176",
+        "q_type": "Existence",
+        "question": "নদী দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0176",
+        "q_type": "Existence",
+        "question": "কাদাভরা পাড়ে কি কাঠের নৌকা সারিবদ্ধভাবে আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0176",
+        "q_type": "Attribute",
+        "question": "দৃশ্যমান ছাউনিটি কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1945",
+        "q_type": "Counting",
+        "question": "মাটিতে কয়জন কুস্তিগীর একে অপরকে জাপটে ধরে লড়ছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1945",
+        "q_type": "Existence",
+        "question": "কুস্তিগীরদের পাশে কি রেফারি দাঁড়িয়ে আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1945",
+        "q_type": "Attribute",
+        "question": "ঐতিহ্যবাহী কুস্তি খেলাটি কেমন মাঠে অনুষ্ঠিত হচ্ছে?",
+        "answer": "উন্মুক্ত বালুময় মাঠে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1945",
+        "q_type": "Reasoning",
+        "question": "মাটিতে কুস্তিগীরদের লড়াইয়ের এই ঐতিহ্যবাহী খেলাটি কী নামে পরিচিত?",
+        "answer": "বলীখেলা",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0491",
+        "q_type": "Attribute",
+        "question": "জানলার দুই পাশের পর্দাগুলো কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0491",
+        "q_type": "Attribute",
+        "question": "ঘরের বামে থাকা টেবিলটি কী দিয়ে তৈরি?",
+        "answer": "কাঠের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0491",
+        "q_type": "Reasoning",
+        "question": "শিশুটি কী করছে?",
+        "answer": "বাইরে দেখছে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0630",
+        "q_type": "Counting",
+        "question": "কর্দমাক্ত পথে কয়জন ছেলে দাঁড়িয়ে আছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0630",
+        "q_type": "Attribute",
+        "question": "বামদিকের ছেলের হাতে কী আছে?",
+        "answer": "১ টি কোদাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0630",
+        "q_type": "Existence",
+        "question": "পেছনে কি কোনো টিনের ঘর দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1704",
+        "q_type": "Existence",
+        "question": "রাস্তায় হেঁটে যাওয়া ব্যক্তির মাথায় কি ঝুড়ি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1704",
+        "q_type": "Attribute",
+        "question": "ভ্যানগাড়িতে কী ধরনের আম সাজিয়ে রাখা হয়েছে?",
+        "answer": "কাঁচা আম",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1704",
+        "q_type": "Counting",
+        "question": "হেঁটে যাওয়া ব্যক্তির মাথায় কয়টি বড় ঝুড়ি আছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1704",
+        "q_type": "OCR",
+        "question": "ভ্যানের পাশে ঝুলানো চারকোনা বোর্ডে কোন মোবাইল সেবার নাম লেখা আছে?",
+        "answer": "নগদ, রকেট",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0664",
+        "q_type": "Attribute",
+        "question": "খাবারগুলো যে টেবিলের ওপর আছে সেটি কীসের তৈরি?",
+        "answer": "কাঠের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0664",
+        "q_type": "Existence",
+        "question": "খাবারের তালিকায় কি বিরিয়ানি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0664",
+        "q_type": "Attribute",
+        "question": "দেয়ালচিত্রটিতে মাছের সাথে আর কোন প্রাণীর ছবি আছে?",
+        "answer": "পাখি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0002",
+        "q_type": "Attribute",
+        "question": "ভ্যান টেনে নেওয়া ব্যক্তির টি-শার্ট কোন রঙের?",
+        "answer": "কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0002",
+        "q_type": "Attribute",
+        "question": "ভ্যানে থাকা ব্যক্তিটি কোন অবস্থায় আছে?",
+        "answer": "অজ্ঞান",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0002",
+        "q_type": "Existence",
+        "question": "ভ্যানের ওপরে শায়িত ব্যক্তির পায়ে জুতা আছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0002",
+        "q_type": "Reasoning",
+        "question": "লোকেরা ভ্যানে করে কাকে নিয়ে যাচ্ছে?",
+        "answer": "আহত ব্যক্তিকে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1105",
+        "q_type": "Existence",
+        "question": "মাঠের চারপাশে কি গাছপালা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1105",
+        "q_type": "Attribute",
+        "question": "সামনের সারির নারীটি কী পরা আছে?",
+        "answer": "শাড়ি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1105",
+        "q_type": "Attribute",
+        "question": "নারী ও শিশুদের পেছনে কারা আছে?",
+        "answer": "ব্যান্ড বাদক দল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1562",
+        "q_type": "Attribute",
+        "question": "তরুণীটি কোন রঙের ব্লাউজ পরেছেন?",
+        "answer": "কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1562",
+        "q_type": "Attribute",
+        "question": "তরুণীর পেছনের স্তম্ভটি কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1562",
+        "q_type": "Counting",
+        "question": "সেখানে কয়টি সবুজ গাছ দেখা যাচ্ছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0408",
+        "q_type": "Attribute",
+        "question": "ছাগলটি কী খাচ্ছে?",
+        "answer": "কাঁঠাল পাতা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0408",
+        "q_type": "Attribute",
+        "question": "কোলাপসিবল গেটটি কোন রঙের?",
+        "answer": "ছাই রঙের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0408",
+        "q_type": "Existence",
+        "question": "গেটের সামনে কি কোনো ছাগল আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0408",
+        "q_type": "Counting",
+        "question": "সেখানে কয়টি ছাগল আছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1724",
+        "q_type": "Attribute",
+        "question": "বাউল শিল্পী কোন রঙের পোশাক পরেছেন?",
+        "answer": "গেরুয়া",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1724",
+        "q_type": "Existence",
+        "question": "বাউল শিল্পীর হাতে কী আছে?",
+        "answer": "একতারা",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1724",
+        "q_type": "Counting",
+        "question": "ছবিতে কয়জন বাউল শিল্পী গান গাইছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1724",
+        "q_type": "Existence",
+        "question": "মাটিতে বসে থাকা ব্যক্তিরা কী বাজাচ্ছে?",
+        "answer": "ঢোলক এবং হারমোনিয়াম",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1281",
+        "q_type": "Attribute",
+        "question": "রাখালটির পরনে থাকা টি-শার্ট কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1281",
+        "q_type": "Existence",
+        "question": "রাখালটির কাঁধে কি ১ টি লাঠি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1281",
+        "q_type": "Counting",
+        "question": "মাঠে কয়জন রাখাল দেখা যাচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1281",
+        "q_type": "Attribute",
+        "question": "রাখালটির মাথায় কী আছে?",
+        "answer": "লালচে গামছা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1561",
+        "q_type": "Attribute",
+        "question": "তরুণীর পেছনের দেয়ালটি কোন রঙের?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1561",
+        "q_type": "Attribute",
+        "question": "তরুণীর কী পরে আছে?",
+        "answer": "শাড়ি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1561",
+        "q_type": "Existence",
+        "question": "তরুণীর কানে কি ঝুমকো দুল দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1026",
+        "q_type": "Attribute",
+        "question": "টেবিলটি কী দিয়ে ঢাকা আছে?",
+        "answer": "ফুলকাটা টেবিলক্লথ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1026",
+        "q_type": "Existence",
+        "question": "টেবিলের ওপর কি বিরিয়ানি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1026",
+        "q_type": "Reasoning",
+        "question": "খাবারগুলো পরিবেশনের জন্য কী ব্যবহার করা হয়েছে?",
+        "answer": "প্লেট ও পাত্র",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0007",
+        "q_type": "Attribute",
+        "question": "লাইনে দাঁড়িয়ে থাকা মাদরাসা শিক্ষার্থীদের পরা পাঞ্জাবি কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0007",
+        "q_type": "Existence",
+        "question": "ছবিতে নারী আছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0007",
+        "q_type": "Attribute",
+        "question": "লাইনে দাঁড়িয়ে থাকা কিশোররা কি মাদরাসা শিক্ষার্থী?",
+        "answer": "হ্যাঁ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0324",
+        "q_type": "Counting",
+        "question": "লোকটির কাঁধে কয়টি বড় বস্তা আছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0324",
+        "q_type": "Attribute",
+        "question": "লোকটির গায়ে থাকা জ্যাকেট কোন রঙের?",
+        "answer": "হলুদ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0324",
+        "q_type": "Existence",
+        "question": "মাঠের ওপরের আকাশটি কি সাদা?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2042",
+        "q_type": "Counting",
+        "question": "প্লেটে কয়টি সবুজ কাঁচা মরিচ সাজানো আছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2042",
+        "q_type": "Attribute",
+        "question": "টেবিলটি কোন রঙের?",
+        "answer": "কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_2042",
+        "q_type": "Existence",
+        "question": "প্লেটে কি ভাঁজ করা রুটি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1575",
+        "q_type": "Attribute",
+        "question": "মাটির আইলের ওপর দাঁড়িয়ে থাকা গাছটি কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1575",
+        "q_type": "Existence",
+        "question": "গাছটির পাশে কি নদী আছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1575",
+        "q_type": "Counting",
+        "question": "আইলের ওপর কয়টি গাছ দাঁড়িয়ে আছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1575",
+        "q_type": "Reasoning",
+        "question": "ডানদিকের নিচু জমির চাষের জমিটি কেমন অবস্থায় আছে?",
+        "answer": "আংশিক জলমগ্ন",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1538",
+        "q_type": "Existence",
+        "question": "সেখানে কি কোনো ধান বোঝাই ভ্যান গাড়ি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1538",
+        "q_type": "Attribute",
+        "question": "দূরে কেমন ফসলের মাঠ দেখা যাচ্ছে?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1538",
+        "q_type": "Reasoning",
+        "question": "কৃষকেরা মেশিনে কী মাড়াই করছে?",
+        "answer": "ধান",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0235",
+        "q_type": "Existence",
+        "question": "ছবির বামে কি কোনো বাঁশের মাচা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0235",
+        "q_type": "Attribute",
+        "question": "নদীতে চলমান নৌকাটি কী দিয়ে তৈরি?",
+        "answer": "কাঠ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0235",
+        "q_type": "Counting",
+        "question": "ছবিতে কয়টি নৌকা দেখা যাচ্ছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1905",
+        "q_type": "Attribute",
+        "question": "মিষ্টিগুলো কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1905",
+        "q_type": "Attribute",
+        "question": "মিষ্টিগুলোর আকার কেমন?",
+        "answer": "ডিম্বাকৃতির",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1905",
+        "q_type": "Existence",
+        "question": "দৃশ্যটিতে কি কোনো চারকোনা ট্রে আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1134",
+        "q_type": "Attribute",
+        "question": "কাপড়টি কোন রঙের?",
+        "answer": "উজ্জ্বল নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1134",
+        "q_type": "Existence",
+        "question": "কাপড়টিতে কি গাছের পাতার মতো মোটিফ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1134",
+        "q_type": "Attribute",
+        "question": "ফ্রেমের ভিতরে কী আকৃতির নকশা আছে?",
+        "answer": "চতুর্ভুজাকৃতির",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1084",
+        "q_type": "Attribute",
+        "question": "বয়স্ক ব্যক্তিটির দাড়ি কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1084",
+        "q_type": "Counting",
+        "question": "পেছনে কয়জন তরুণ ছেলেকে দেখা যাচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1084",
+        "q_type": "Existence",
+        "question": "বোর্ডটিতে কি হাতঘড়ি ঝুলানো আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0782",
+        "q_type": "OCR",
+        "question": "বোর্ডে বাংলায় কী লেখা আছে?",
+        "answer": "শুভ নববর্ষ ১৪৩৩",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0782",
+        "q_type": "Attribute",
+        "question": "ঝুলন্ত কাগজের সাজসজ্জা কোন রঙের?",
+        "answer": "লাল ও কমলা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0782",
+        "q_type": "Existence",
+        "question": "দেয়ালে কি মাছ ঝুলিয়ে দেওয়া হয়েছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2059",
+        "q_type": "Attribute",
+        "question": "মাংসের তরকারির ঝোলটি কোন রঙের?",
+        "answer": "ঘন লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_2059",
+        "q_type": "Counting",
+        "question": "ভাতের ওপরে কয়টি কাঁচা মরিচ রাখা আছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2059",
+        "q_type": "Existence",
+        "question": "প্লেটেটি টেবিলে আছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1394",
+        "q_type": "Counting",
+        "question": "নৌকাটিতে কয়জন ব্যক্তি বসে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1394",
+        "q_type": "Attribute",
+        "question": "নৌকাটি কী দিয়ে তৈরি?",
+        "answer": "কাঠের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1394",
+        "q_type": "Existence",
+        "question": "ব্যক্তির মাথায় কি ছাতা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1394",
+        "q_type": "Attribute",
+        "question": "নদীর সামনের অংশে কী সাঁতার কাটছে?",
+        "answer": "১ টি হাঁস",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0225",
+        "q_type": "Counting",
+        "question": "মেঠো পথের ধারে ঘাসের ওপর কয়জন ব্যক্তি বসে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0225",
+        "q_type": "Attribute",
+        "question": "ব্যক্তির পরনের প্যান্ট কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0225",
+        "q_type": "Existence",
+        "question": "ব্যক্তির পাশে কি একজোড়া কালো জুতো রাখা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0225",
+        "q_type": "Attribute",
+        "question": "ধানক্ষেতের পাশে কেমন পথ দেখা যাচ্ছে?",
+        "answer": "মেঠো পথ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1548",
+        "q_type": "Counting",
+        "question": "চিত্রকর্মটিতে কয়টি পাখি আঁকা আছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1548",
+        "q_type": "Attribute",
+        "question": "চিত্রকর্মটির ফ্রেম কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1548",
+        "q_type": "Existence",
+        "question": "চিত্রাধারটি কি ১ টি কাঁচের দরজার সামনে আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1044",
+        "q_type": "Attribute",
+        "question": "খাবারগুলো যে টেবিলের ওপর রাখা হয়েছে তা কোন রঙের?",
+        "answer": "কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1044",
+        "q_type": "Attribute",
+        "question": "খাবার সাজানো প্লেটগুলো কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1044",
+        "q_type": "Existence",
+        "question": "প্লেটে কি গোল করে কাটা শসা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1044",
+        "q_type": "Reasoning",
+        "question": "পেঁয়াজ ও মরিচ দিয়ে কী তৈরি করা হয়েছে?",
+        "answer": "ভর্তা",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0742",
+        "q_type": "Attribute",
+        "question": "মাছভর্তি জালটি কোন রঙের?",
+        "answer": "গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0742",
+        "q_type": "Attribute",
+        "question": "জালটি কেমন মেঝের ওপর পড়ে আছে?",
+        "answer": "ভেজা ও কাদাটে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0742",
+        "q_type": "Existence",
+        "question": "জালের সুতোর ফাঁক দিয়ে কি মাছ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1839",
+        "q_type": "Existence",
+        "question": "হিজাব পরা মেয়েটি কি ১ টি প্লাস্টিকের বাটি ধরে আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1839",
+        "q_type": "Counting",
+        "question": "পেছনে কয়জন ছেলে দাঁড়িয়ে আছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1839",
+        "q_type": "Attribute",
+        "question": "হিজাব পরা মেয়েটির হাতের বাটিটি কীসের তৈরি?",
+        "answer": "প্লাস্টিকের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1839",
+        "q_type": "Attribute",
+        "question": "শিশুদের সামনে থাকা পাত্রগুলোতে কী রাখা আছে?",
+        "answer": "খাবার",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1530",
+        "q_type": "Counting",
+        "question": "ছবিতে কয়টি ঐতিহ্যবাহী রিকশা আঁকা আছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1530",
+        "q_type": "Attribute",
+        "question": "সবুজ পাতার মাঝে ফুটে থাকা ফুলগুলো কোন রঙের?",
+        "answer": "গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1530",
+        "q_type": "Existence",
+        "question": "নোটবুকটির চারপাশে কি রঙের টিউব ছড়িয়ে ছিটিয়ে রাখা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1530",
+        "q_type": "Attribute",
+        "question": "রিকশাগুলোর পেছনে কেমন দেয়াল আছে?",
+        "answer": "খিলানযুক্ত দেয়াল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1150",
+        "q_type": "Attribute",
+        "question": "সামনের সারির দাড়িওয়ালা ব্যক্তিটি কোন রঙের শার্ট পরে আছে?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1150",
+        "q_type": "Attribute",
+        "question": "সামনের সারির যুবকের পোশাক কোন রঙের?",
+        "answer": "কমলা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1150",
+        "q_type": "Existence",
+        "question": "ছবিতে মাটির ঘর আছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0286",
+        "q_type": "Counting",
+        "question": "নীল সাগরে কয়টি মাছ ধরার নৌকা দেখা যাচ্ছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0286",
+        "q_type": "Attribute",
+        "question": "নৌকাটির নিচের অংশ কোন রঙের?",
+        "answer": "কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0286",
+        "q_type": "Existence",
+        "question": "নৌকার মাঝখানের মাস্তুলে কি পতাকা উড়ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0286",
+        "q_type": "Attribute",
+        "question": "নৌকাটির উপরের অংশ কোন রঙের?",
+        "answer": "গাঢ় সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0940",
+        "q_type": "Counting",
+        "question": "নৌকায় কয়জন ব্যক্তি দাঁড়িয়ে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0940",
+        "q_type": "Attribute",
+        "question": "ব্যক্তিটি কী দিয়ে নৌকাটি চালাচ্ছেন?",
+        "answer": "দীর্ঘ লগি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0940",
+        "q_type": "Existence",
+        "question": "নদীর তীরে কি পাহাড়ের মতো ভূখণ্ড দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1812",
+        "q_type": "Existence",
+        "question": "ছবিতে কি ঐতিহ্যবাহী নৌকা বাইচ প্রতিযোগিতা দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1812",
+        "q_type": "Attribute",
+        "question": "নৌকার পেছনে কিসের পটভূমি আছে?",
+        "answer": "সবুজ গাছপালার",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1812",
+        "q_type": "Attribute",
+        "question": "নৌকাটি দেখতে কেমন?",
+        "answer": "দীর্ঘ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1812",
+        "q_type": "Reasoning",
+        "question": "নৌকার মাঝখানে দাঁড়িয়ে থাকা ব্যক্তিরা কী করছে?",
+        "answer": "উৎসাহ দিচ্ছে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1343",
+        "q_type": "Counting",
+        "question": "গরুর গাড়িটি টেনে নিয়ে যাওয়ার জন্য কয়টি বলদ আছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1343",
+        "q_type": "Attribute",
+        "question": "গাড়িটি যে রাস্তার ওপর দিয়ে এগিয়ে চলেছে সেটি কী ধরনের?",
+        "answer": "মাটির রাস্তা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1343",
+        "q_type": "Existence",
+        "question": "গরুর গাড়িটিতে কী বোঝাই করা আছে?",
+        "answer": "খড়",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1343",
+        "q_type": "Attribute",
+        "question": "গাড়িটি টেনে নিয়ে যাওয়া বলদ দুটির গায় কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1471",
+        "q_type": "Attribute",
+        "question": "সূচিকর্মটি কোন রঙের কাপড়ের ওপর করা হয়েছে?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1471",
+        "q_type": "Existence",
+        "question": "কাপড়ের ওপর কি নকশিকাঁথার সূচিকর্ম দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1471",
+        "q_type": "Attribute",
+        "question": "বিভিন্ন রঙের সুতা দিয়ে কীসের নকশা ফুটিয়ে তোলা হয়েছে?",
+        "answer": "ফুল, পাতা, লতা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1932",
+        "q_type": "Existence",
+        "question": "জেলের মাথায় কি কোনো টুপি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1932",
+        "q_type": "Attribute",
+        "question": "ছবিটি কোন রঙের?",
+        "answer": "সাদা-কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1932",
+        "q_type": "Reasoning",
+        "question": "ক্যামেরার দিকে জেলের শরীরের কোন অংশটি আছে?",
+        "answer": "পিঠ",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1932",
+        "q_type": "Counting",
+        "question": "ছবিতে কয়জন জেলেকে দেখা যাচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0549",
+        "q_type": "Attribute",
+        "question": "ছেলেটি কোন রঙের হাফপ্যান্ট পরে আছে?",
+        "answer": "কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0549",
+        "q_type": "Attribute",
+        "question": "গোলাপ রাখা বালতিটি কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0549",
+        "q_type": "Existence",
+        "question": "সাদা বালতিতে কি লাল গোলাপ রাখা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0549",
+        "q_type": "Attribute",
+        "question": "ছেলেটির গায়ে থাকা শার্টটি কেমন?",
+        "answer": "বাদামি চেক",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1649",
+        "q_type": "Counting",
+        "question": "থালার বামে কয়টি পুলি পিঠা দেখা যাচ্ছে?",
+        "answer": "চারটি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1649",
+        "q_type": "Attribute",
+        "question": "ডানে ছড়িয়ে থাকা পুরের টুকরোগুলো কী আকৃতির?",
+        "answer": "ডিম্বাকৃতির",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1649",
+        "q_type": "Existence",
+        "question": "ধাতব থালায় কি কাঁচা পুলি পিঠা রাখা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0115",
+        "q_type": "Attribute",
+        "question": "রাস্তার বামে থাকা মাইক্রোবাসটি কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0115",
+        "q_type": "Existence",
+        "question": "রাস্তায় কি কোনো রিকশা দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0115",
+        "q_type": "Counting",
+        "question": "ছবিতে কয়টি সাদা পিকআপ ভ্যান আছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1574",
+        "q_type": "Counting",
+        "question": "নদীর তীরে কয়জন ব্যক্তি দাঁড়িয়ে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1574",
+        "q_type": "Attribute",
+        "question": "নদীর পাড়টি কী দ্বারা আবৃত?",
+        "answer": "বালু ও পাথর",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1574",
+        "q_type": "Reasoning",
+        "question": "লোকটি কী করছে?",
+        "answer": "মাছ ধরছে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1574",
+        "q_type": "Existence",
+        "question": "পেছনে ভবন আছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1403",
+        "q_type": "Attribute",
+        "question": "পথের পাশে থাকা ফসলের জমিটি কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1403",
+        "q_type": "Existence",
+        "question": "মাঠের মাঝখান দিয়ে কি মাটির পথ চলে গেছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1403",
+        "q_type": "Attribute",
+        "question": "মাটির পথের দুই পাশে কিসের ক্ষেত আছে?",
+        "answer": "আখের ক্ষেত",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0450",
+        "q_type": "OCR",
+        "question": "পেছনের ব্যানারে কোন পত্রিকার নাম লেখা আছে?",
+        "answer": "বাংলাদেশ প্রতিদিন",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0450",
+        "q_type": "Attribute",
+        "question": "পুরুষটির স্যুট কোন রঙের?",
+        "answer": "কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0450",
+        "q_type": "Existence",
+        "question": "টেবিলে কি সাদা প্লেট আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0450",
+        "q_type": "Counting",
+        "question": "ছবিতে কয়জন মানুষ কেক কাটছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0553",
+        "q_type": "Existence",
+        "question": "শিশুর মুখে কি সাদা দাঁত দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0553",
+        "q_type": "Attribute",
+        "question": "শিশুর নাকে ও গালে কী মাখা আছে?",
+        "answer": "কাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0553",
+        "q_type": "Attribute",
+        "question": "শিশুর দৃশ্যমান দাঁত কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0947",
+        "q_type": "Existence",
+        "question": "রিকশার সামনের অংশে কি কোনো মাইক লাগানো আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0947",
+        "q_type": "Counting",
+        "question": "রিকশার পেছনের সিটে কয়জন যাত্রী বসে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0947",
+        "q_type": "Attribute",
+        "question": "পটভূমিতে চলমান বাসটি কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0351",
+        "q_type": "Attribute",
+        "question": "হালকা নীল রঙের বাড়ির দেয়ালে লতিয়ে থাকা ফুলটি কোন রঙের?",
+        "answer": "গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0351",
+        "q_type": "Existence",
+        "question": "বাড়ির সামনে কি ১ টি লোহার গেট আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0351",
+        "q_type": "Attribute",
+        "question": "বস্তার পাশে থাকা বহুতল ভবনটি কোন রঙের?",
+        "answer": "গাঢ় গোলাপি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1248",
+        "q_type": "Counting",
+        "question": "রেললাইনের ওপর দিয়ে কয়জন ব্যক্তি হেঁটে যাচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1248",
+        "q_type": "Attribute",
+        "question": "ব্যক্তিটির পরা জিন্স কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1248",
+        "q_type": "Existence",
+        "question": "রেললাইনের দুই পাশে কি গাছপালা দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1248",
+        "q_type": "Attribute",
+        "question": "ব্যক্তিটির হালকা সবুজ শার্টে কীসের নকশা আছে?",
+        "answer": "পাতার",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1400",
+        "q_type": "Attribute",
+        "question": "হেঁটে যাওয়া নারীর পোশাক কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1400",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি কোনো ল্যাম্পপোস্ট দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1400",
+        "q_type": "Counting",
+        "question": "রাস্তায় কয়জন নারীকে হেঁটে যেতে দেখা যাচ্ছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1919",
+        "q_type": "Attribute",
+        "question": "নৌকাগুলো কীসের তৈরি?",
+        "answer": "কাঠের",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1919",
+        "q_type": "Existence",
+        "question": "নৌকাগুলোর মাস্তুলে কি পতাকা উড়ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1919",
+        "q_type": "Reasoning",
+        "question": "পানির উপরিভাগে কীসের আলো প্রতিফলিত হচ্ছে?",
+        "answer": "সূর্যের আলো",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1373",
+        "q_type": "Attribute",
+        "question": "নদীর ওপারে থাকা মাঠ কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1373",
+        "q_type": "Existence",
+        "question": "আকাশে কি সূর্য দেখা যাচ্ছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1373",
+        "q_type": "Attribute",
+        "question": "নদীর ওপারে কোন গাছ সারিবদ্ধভাবে দেখা যাচ্ছে?",
+        "answer": "তালগাছ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0759",
+        "q_type": "Attribute",
+        "question": "পেছনের আকাশে ছেয়ে যাওয়া রঙটি কী?",
+        "answer": "বেগুনি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0759",
+        "q_type": "Existence",
+        "question": "কোন বাচ্চা হেঁটে আসছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0759",
+        "q_type": "Attribute",
+        "question": "অস্তগামী সূর্যটির রঙ কেমন?",
+        "answer": "উজ্জ্বল লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0759",
+        "q_type": "Counting",
+        "question": "মেঠো পথে কয়জন মানুষ হেঁটে যাচ্ছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0929",
+        "q_type": "Attribute",
+        "question": "ধান ক্ষেত কোন রঙের?",
+        "answer": "সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0929",
+        "q_type": "Attribute",
+        "question": "ছেলেটি কী পরা অবস্থায় আছে?",
+        "answer": "লুঙ্গি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0929",
+        "q_type": "Counting",
+        "question": "সেখানে কয়টি ছেলে দাঁড়িয়ে আছে?",
+        "answer": "১ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2033",
+        "q_type": "Existence",
+        "question": "ছবিতে কি কাঁসার থালায় সাজানো খাবারের থালি দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2033",
+        "q_type": "Attribute",
+        "question": "মাছের টুকরোটি কী দিয়ে সাজানো আছে?",
+        "answer": "লাল মরিচ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_2033",
+        "q_type": "Counting",
+        "question": "বাটিতে কয় টুকরো মাছ আছে?",
+        "answer": "এক টুকরো",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_2033",
+        "q_type": "Attribute",
+        "question": "ব্যক্তির হাতটি কীসের বাটি ধরে আছে?",
+        "answer": "কাঁসার",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1775",
+        "q_type": "OCR",
+        "question": "ব্যানারে বাংলায় কী লেখা আছে?",
+        "answer": "গহনা গল্প",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1775",
+        "q_type": "Existence",
+        "question": "টেবিলের ওপর কি কানের দুল সাজানো আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1775",
+        "q_type": "Attribute",
+        "question": "প্রদর্শনীতে কী ধরণের গহনা সাজিয়ে রাখা হয়েছে?",
+        "answer": "ঐতিহ্যবাহী গহনা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1752",
+        "q_type": "Attribute",
+        "question": "মঞ্চের পটভূমিটি কোন রঙের?",
+        "answer": "হালকা নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1752",
+        "q_type": "Existence",
+        "question": "তরুণীর মাথায় কাপড় আছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1752",
+        "q_type": "Counting",
+        "question": "তরুণীর দুই পাশে আরও কয়জন নৃত্যশিল্পীর হাত দেখা যাচ্ছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1752",
+        "q_type": "Reasoning",
+        "question": "তরুণীটি মঞ্চে কী করছে?",
+        "answer": "নাচছে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0467",
+        "q_type": "Attribute",
+        "question": "বারান্দার পিলার কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0467",
+        "q_type": "Attribute",
+        "question": "ষাঁড়টি কোন দিকে তাকিয়ে আছে?",
+        "answer": "বামে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0467",
+        "q_type": "Existence",
+        "question": "ষাঁড়টির নাকে ও গলায় কি দড়ি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0467",
+        "q_type": "Counting",
+        "question": "সেখানে কয়টি কুঁজওয়ালা গরু দাঁড়িয়ে আছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0394",
+        "q_type": "Attribute",
+        "question": "মানুষগুলো কোন রঙের চেয়ারে বসে আছে?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0394",
+        "q_type": "Existence",
+        "question": "বামে কি ১ টি নীল ড্রাম আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0394",
+        "q_type": "Attribute",
+        "question": "ইটের চুলার ওপর কী রাখা আছে?",
+        "answer": "বড় ডেকচি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0741",
+        "q_type": "Existence",
+        "question": "রাস্তার পাশে কি মাটির তৈরি ফুলদানি সাজিয়ে রাখা হয়েছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0741",
+        "q_type": "Attribute",
+        "question": "সাজানো পাত্র এবং ব্যাংকগুলো কীসের তৈরি?",
+        "answer": "মাটির",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0741",
+        "q_type": "Reasoning",
+        "question": "ব্যস্ত রাস্তা ও ভবনগুলো দৃশ্যপটের কোন দিকে দেখা যাচ্ছে?",
+        "answer": "পেছনে",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1814",
+        "q_type": "Counting",
+        "question": "প্রতিযোগিতায় কয়টি দীর্ঘ সরু নৌকা আছে?",
+        "answer": "৩ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1814",
+        "q_type": "Attribute",
+        "question": "মাঝিদের পোশাক কোন রঙের?",
+        "answer": "হলুদ, কমলা, সবুজ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1814",
+        "q_type": "Existence",
+        "question": "ছবির পটভূমিতে কি ঘন সবুজ গাছপালা দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1267",
+        "q_type": "Attribute",
+        "question": "লঞ্চটি কোন রঙের?",
+        "answer": "সাদা ও নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1267",
+        "q_type": "Existence",
+        "question": "কোন নৌকা দেখা যাচ্ছে?",
+        "answer": "না",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1267",
+        "q_type": "Reasoning",
+        "question": "এটি কী ধরনের লঞ্চ?",
+        "answer": "যাত্রীবাহী",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0601",
+        "q_type": "Attribute",
+        "question": "বৃদ্ধ লোকটির দাড়ি কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0601",
+        "q_type": "Counting",
+        "question": "বৃদ্ধ লোকটির বাম হাতে কয়টি লাঠি আছে?",
+        "answer": "১ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0601",
+        "q_type": "Existence",
+        "question": "বৃদ্ধ লোকটির মুখে কি ১ টি সিগারেট আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0776",
+        "q_type": "Attribute",
+        "question": "মাদুরগুলো কীসের তৈরি?",
+        "answer": "প্লাস্টিক বা সুতোর",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0776",
+        "q_type": "Existence",
+        "question": "সামনে কি কোনো হাত মাদুর স্পর্শ করছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0776",
+        "q_type": "Reasoning",
+        "question": "মাদুরগুলোকে কেন স্তূপ করে রাখা হয়েছে?",
+        "answer": "বিক্রির জন্য",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1993",
+        "q_type": "Attribute",
+        "question": "দর্শকরা কোন রঙের চাদরের ওপর বসে আছে?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1993",
+        "q_type": "OCR",
+        "question": "ব্যানারে কোন ধরনের নাট্যের কথা উল্লেখ আছে?",
+        "answer": "পথনাট্য",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_1993",
+        "q_type": "Existence",
+        "question": "গাছের কাণ্ডে কি কোনো ব্যানার ঝুলছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1993",
+        "q_type": "Attribute",
+        "question": "এক যুবককে কী বাজাতে দেখা যাচ্ছে?",
+        "answer": "গিটার",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0089",
+        "q_type": "OCR",
+        "question": "দোকানের ওপরে থাকা বড় সাইনবোর্ডটিতে কী নাম লেখা রয়েছে?",
+        "answer": "সবুজ জেনারেল স্টোর",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0089",
+        "q_type": "Existence",
+        "question": "দোকানের ডানে কি কোনো পুরুষ দাঁড়িয়ে আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0089",
+        "q_type": "Attribute",
+        "question": "পুরুষটির প্যান্ট কোন রঙের?",
+        "answer": "কালো",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0542",
+        "q_type": "Counting",
+        "question": "বাঁশের বাঁকের দুই পাশের ঝুড়িতে মোট কয়জন শিশু বসে আছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0542",
+        "q_type": "Attribute",
+        "question": "বামের শিশুর পরনের টুপি কোন রঙের?",
+        "answer": "সাদা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0542",
+        "q_type": "Existence",
+        "question": "পথচারী ব্যক্তিটির কাঁধে কি বাঁশের বাঁক আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0542",
+        "q_type": "Attribute",
+        "question": "ডানের শিশুর পরনে কোন রঙের স্কার্ট আছে?",
+        "answer": "কমলা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1736",
+        "q_type": "Counting",
+        "question": "রিংয়ের ভিতরে কয়জন কুস্তিগীর লড়াই করছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1736",
+        "q_type": "Attribute",
+        "question": "রেফারিদের পরা টুপি কোন রঙের?",
+        "answer": "হলুদ",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1736",
+        "q_type": "Existence",
+        "question": "উঁচুমঞ্চে কি ক্যামেরা ক্রুদের দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1736",
+        "q_type": "Reasoning",
+        "question": "রিংয়ের চারপাশে অজস্র মানুষের এই বিশাল জমায়েত কোন ঐতিহ্যবাহী প্রতিযোগিতার?",
+        "answer": "বলীখেলা",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0190",
+        "q_type": "Existence",
+        "question": "পেছনে কি ১ টি বড় ব্যানার দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0190",
+        "q_type": "Attribute",
+        "question": "সারিবদ্ধভাবে বসা মানুষগুলো কী পরে আছে?",
+        "answer": "টুপি ও পাঞ্জাবি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0190",
+        "q_type": "Existence",
+        "question": "জনসমাগম দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1564",
+        "q_type": "Attribute",
+        "question": "তরুণীটির পরা ওড়না কোন রঙের?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1564",
+        "q_type": "Existence",
+        "question": "পটভূমিতে কি কোনো ফুলের বাগান দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1564",
+        "q_type": "Attribute",
+        "question": "তরুণীটির হাতে কোন রঙের চুড়ি রয়েছে?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0319",
+        "q_type": "Existence",
+        "question": "জলাশয়ের স্বচ্ছ পানিতে কি হাঁস সাঁতার কাটছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0319",
+        "q_type": "Attribute",
+        "question": "হাঁসগুলো কেমন পানিতে সাঁতার কাটছে?",
+        "answer": "স্বচ্ছ পানিতে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0319",
+        "q_type": "Attribute",
+        "question": "হাঁসগুলোর মধ্যে কেমন মাথার হাঁস আছে?",
+        "answer": "কালচে মাথার",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0866",
+        "q_type": "Attribute",
+        "question": "ডানপাশের সাইকেল আরোহীর জার্সি কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0866",
+        "q_type": "Existence",
+        "question": "রাস্তার পাশে কি পথচারীরা বসে আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0866",
+        "q_type": "Attribute",
+        "question": "সামনের দিকে কেমন রিকশা দেখা যাচ্ছে?",
+        "answer": "রঙিন",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0327",
+        "q_type": "Counting",
+        "question": "মানুষটি কাঁধে কয়টি ঝুড়ি ঝুলিয়ে হাঁটছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0327",
+        "q_type": "Attribute",
+        "question": "ছবিতে আকাশের রং কেমন?",
+        "answer": "সোনালি ও নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0327",
+        "q_type": "Existence",
+        "question": "সোনালি ও নীল আকাশের সামনে কার অবয়ব দেখা যাচ্ছে?",
+        "answer": "১ জন মানুষের",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0027",
+        "q_type": "Attribute",
+        "question": "ব্যক্তিটির টি-শার্ট কোন রঙের?",
+        "answer": "আকাশি",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0027",
+        "q_type": "Attribute",
+        "question": "কেউ বসে আছে?",
+        "answer": "না",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0027",
+        "q_type": "Existence",
+        "question": "আকাশে কি মেঘ দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0903",
+        "q_type": "Attribute",
+        "question": "ব্যক্তিটির হাফপ্যান্ট কোন রঙের?",
+        "answer": "নীল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0903",
+        "q_type": "Existence",
+        "question": "ব্যক্তিটির পেছনে কি টিনের বেড়া দেওয়া দেয়াল দেখা যাচ্ছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0903",
+        "q_type": "Attribute",
+        "question": "ঘূর্ণায়মান চাকার ওপর কাদা মাটি দিয়ে কী তৈরি করা হচ্ছে?",
+        "answer": "মাটির পাত্র",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0903",
+        "q_type": "Counting",
+        "question": "ব্যক্তিটির কয়টি হাত কাদায় মাখানো?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0815",
+        "q_type": "Existence",
+        "question": "দৃশ্যটি কি রাতের বেলার?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0815",
+        "q_type": "Attribute",
+        "question": "রিকশাটি কী দিয়ে সাজানো হয়েছে?",
+        "answer": "ঐতিহ্যবাহী রিকশা আর্ট",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0815",
+        "q_type": "Existence",
+        "question": "রিকশার পেছনে কি আরেকটি রিকশা আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0815",
+        "q_type": "Reasoning",
+        "question": "দৃশ্যটি আলোকিত হওয়ার উৎস কী?",
+        "answer": "ল্যাম্পপোস্ট ও ভবন",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0815",
+        "q_type": "OCR",
+        "question": "রিকশার হুডের ওপরের অংশে বাংলায় কী নাম লেখা আছে?",
+        "answer": "মোঃ আজিজ মিস্ত্রী",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0123",
+        "q_type": "OCR",
+        "question": "নিচের বোর্ডটিতে কী লেখা রয়েছে?",
+        "answer": "সামনে বাজার",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0123",
+        "q_type": "Attribute",
+        "question": "ওপরে থাকা ট্রাফিক সাইনবোর্ডটির পাড়ের কোন রঙের?",
+        "answer": "লাল",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0123",
+        "q_type": "Existence",
+        "question": "সাইনবোর্ডের ত্রিভুজের ভেতরে কি মানুষের প্রতীক আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0123",
+        "q_type": "Counting",
+        "question": "ছবিতে ভিন্ন আকৃতির কয়টি বোর্ড আছে?",
+        "answer": "২ টি",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1729",
+        "q_type": "Attribute",
+        "question": "ছবিতে কোন ধরনের হস্তশিল্প প্রদর্শিত হচ্ছে?",
+        "answer": "পোড়ামাটির হস্তশিল্প",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1729",
+        "q_type": "Existence",
+        "question": "ছবিতে কি দেব-দেবীর ছোট মূর্তি আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_1729",
+        "q_type": "Attribute",
+        "question": "মাটির লণ্ঠনগুলো কী আকৃতির?",
+        "answer": "তারা আকৃতির",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_1729",
+        "q_type": "Attribute",
+        "question": "লণ্ঠনগুলোর গায়ে কী ধরনের নকশা খোদাই করা আছে?",
+        "answer": "জ্যামিতিক ও তারার",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0915",
+        "q_type": "Counting",
+        "question": "কয়জন কারিগর পাত্র ও থালায় তুলি দিয়ে নকশা আঁকছে?",
+        "answer": "২ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0915",
+        "q_type": "Attribute",
+        "question": "কারিগররা কোথায় বসে মাটির পাত্র তৈরি করছে?",
+        "answer": "মাটিতে",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0915",
+        "q_type": "Existence",
+        "question": "তাদের সামনে কি মাটির কলস ও হাঁড়ি সাজানো আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0915",
+        "q_type": "Attribute",
+        "question": "ডানদিকের কুমোরটি কী ঘুরিয়ে মাটির পাত্রের আকার দিচ্ছে?",
+        "answer": "চাকা",
+        "level": "Level 2"
+    },
+    {
+        "image_id": "CS_0103",
+        "q_type": "Counting",
+        "question": "কয়জন দাঁড়িয়ে আছে?",
+        "answer": "৩ জন",
+        "level": "Level 1"
+    },
+    {
+        "image_id": "CS_0103",
+        "q_type": "Reasoning",
+        "question": "মেঝেতে কেউ শুয়ে আছে?",
+        "answer": "না",
+        "level": "Level 3"
+    },
+    {
+        "image_id": "CS_0103",
+        "q_type": "Existence",
+        "question": "সামনের সারিতে বসা দাড়িওয়ালা ব্যক্তিটি কি চশমা পরে আছে?",
+        "answer": "হ্যাঁ",
+        "level": "Level 1"
+    }
+]
