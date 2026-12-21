@@ -18,9 +18,11 @@ Everything needed to check the numbers in the paper, without access to the autho
 - **Judge**: GPT-OSS-120B, text only (question, ground truth, prediction; never the image). It validates the scorer, not the models.  
 - **Format cleanup**: image tokens and leading `উত্তর:` prefixes are stripped in memory before scoring. The raw files in `predictions/` are unchanged.  
    
+
 **What changed from the reviewed version**  
 The reviewed paper reported 706 evaluated items from a 7,038-pair release. The public release now has 7,197 pairs and a 718-item test split; every number in `results/` is computed on that split. Two Gemini 2.5 models were retired by the provider and were replaced by their successors (Gemini 3.8 Flash and Gemini 3.5 Flash Lite), and Gemini 3.5 Flash by Gemini 3.6 Flash.  
    
+
 **Notebooks**  
 `notebooks/` holds one notebook per model, 12 in all: `qwen-2-5`, `pangea-7b`, `internvl-2-5-8b`, `llama-3-2-vision-11b`, `closed-source`, `smolvlm2-base`, `smolvlm2-finetune`, `banglabert-vit`, `banglabert-resnet50`, `easyocr` (OCR baselines), `scoring-and-tables` (RA-fixed, BERTScore, majority baseline), and `llm-judge`.     
 - All cell outputs and execution counts were stripped; the files are source only.  
